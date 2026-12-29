@@ -10,6 +10,7 @@ import {
   Award,
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
+import ProductImage from "@/components/ProductImage";
 import CTASection from "@/components/CTASection";
 
 export const metadata = {
@@ -65,7 +66,7 @@ export default function ProductsPage() {
                 href="/smart-lighting"
                 className="group relative block overflow-hidden rounded-3xl glass border-glow transition-all duration-500 hover:-translate-y-2 h-full"
               >
-                <div className="relative h-64 sm:h-72 overflow-hidden bg-gradient-to-br from-[#0a1a35] via-[#0a1530] to-[#0c0a30]">
+                <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-[#0a1a35] via-[#0a1530] to-[#0c0a30]">
                   <div className="absolute inset-0 grid-bg opacity-30" />
                   <div className="absolute -top-12 -right-12 w-48 h-48 rounded-full blur-3xl opacity-50 animate-beam bg-cyan-500" />
                   <div
@@ -83,6 +84,13 @@ export default function ProductsPage() {
                       عکس محصول به‌زودی اضافه می‌شود
                     </p>
                   </div>
+                  {/* عکس واقعی محصول در صورت وجود */}
+                  <ProductImage
+                    baseSrc="/images/smart-lighting"
+                    alt="سیستم روشنایی هوشمند HSF لایت"
+                    fallback={null}
+                    containerClassName="absolute inset-0"
+                  />
                 </div>
 
                 <div className="p-7">
@@ -134,7 +142,7 @@ export default function ProductsPage() {
                 href="/coin-detector"
                 className="group relative block overflow-hidden rounded-3xl glass border-glow transition-all duration-500 hover:-translate-y-2 h-full"
               >
-                <div className="relative h-64 sm:h-72 overflow-hidden bg-gradient-to-br from-[#1a0a35] via-[#1a0a30] to-[#0c0a30]">
+                <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-[#1a0a35] via-[#1a0a30] to-[#0c0a30]">
                   <div className="absolute inset-0 grid-bg opacity-30" />
                   <div className="absolute -top-12 -right-12 w-48 h-48 rounded-full blur-3xl opacity-50 animate-beam bg-purple-500" />
                   <div
@@ -152,6 +160,13 @@ export default function ProductsPage() {
                       عکس محصول به‌زودی اضافه می‌شود
                     </p>
                   </div>
+                  {/* عکس واقعی محصول در صورت وجود */}
+                  <ProductImage
+                    baseSrc="/images/coin-detector"
+                    alt="دستگاه تشخیص سکه اصل سکه بان"
+                    fallback={null}
+                    containerClassName="absolute inset-0"
+                  />
                 </div>
 
                 <div className="p-7">

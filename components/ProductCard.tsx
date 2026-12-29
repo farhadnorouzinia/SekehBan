@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { ReactNode } from "react";
+import ProductImage from "./ProductImage";
 
 interface ProductCardProps {
   href: string;
@@ -13,6 +14,8 @@ interface ProductCardProps {
   features: string[];
   imagePlaceholder: string;
   imageHint: string;
+  // مسیر پایه عکس واقعی محصول، مثل "/images/smart-lighting" (اختیاری)
+  imageBaseSrc?: string;
 }
 
 export default function ProductCard({
@@ -26,6 +29,7 @@ export default function ProductCard({
   features,
   imagePlaceholder,
   imageHint,
+  imageBaseSrc,
 }: ProductCardProps) {
   const isCyan = badgeColor === "cyan";
   return (
@@ -35,7 +39,7 @@ export default function ProductCard({
     >
       {/* Image placeholder area */}
       <div
-        className={`relative h-64 sm:h-72 overflow-hidden ${
+        className={`relative aspect-[4/3] overflow-hidden ${
           isCyan
             ? "bg-gradient-to-br from-[#0a1a35] via-[#0a1530] to-[#0c0a30]"
             : "bg-gradient-to-br from-[#1a0a35] via-[#1a0a30] to-[#0c0a30]"
@@ -77,6 +81,16 @@ export default function ProductCard({
             {imageHint}
           </p>
         </div>
+
+        {/* عکس واقعی محصول: اگر در پوشه images باشد، روی جانگهدار نمایش داده می‌شود */}
+        {imageBaseSrc && (
+          <ProductImage
+            baseSrc={imageBaseSrc}
+            alt={title}
+            fallback={null}
+            containerClassName="absolute inset-0"
+          />
+        )}
       </div>
 
       {/* Content */}

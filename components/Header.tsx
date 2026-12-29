@@ -38,9 +38,14 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-4">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-400 to-purple-600 flex items-center justify-center shadow-[0_0_24px_-4px_rgba(0,229,255,0.6)] group-hover:shadow-[0_0_36px_-2px_rgba(168,85,247,0.7)] transition-all duration-500">
-            <span className="text-sm font-extrabold text-white tracking-tight">HSF</span>
-            <span className="absolute inset-0 rounded-2xl border border-white/20" />
+          <div className="relative w-12 h-12 rounded-2xl bg-white flex items-center justify-center overflow-hidden shadow-[0_0_24px_-4px_rgba(0,229,255,0.6)] group-hover:shadow-[0_0_36px_-2px_rgba(168,85,247,0.7)] transition-all duration-500">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/logo.png"
+              alt="لوگوی هوشمند سازه فراسیم"
+              className="w-full h-full object-contain p-1.5"
+            />
+            <span className="absolute inset-0 rounded-2xl border border-white/30 pointer-events-none" />
           </div>
           <div className="flex flex-col leading-tight">
             <span className="text-base font-extrabold text-white">هوشمند سازه فراسیم</span>

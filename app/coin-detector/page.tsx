@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import ImagePlaceholder from "@/components/ImagePlaceholder";
+import ProductImage from "@/components/ProductImage";
 import CTASection from "@/components/CTASection";
 
 export const metadata = {
@@ -85,24 +86,15 @@ export default function CoinDetectorPage() {
                   label="سکه بان"
                   hint="عکس محصول به‌زودی اضافه می‌شود"
                   variant="purple"
-                  height="h-80 sm:h-96"
+                  height="aspect-[4/3]"
                 />
-                {/* Floating stat cards */}
-                <div className="absolute -top-4 -right-4 glass rounded-2xl px-4 py-3 border-glow animate-float">
-                  <div className="text-lg font-extrabold text-gradient-purple">
-                    دقت بالا
-                  </div>
-                  <div className="text-xs text-text-muted">در تشخیص اصالت</div>
-                </div>
-                <div
-                  className="absolute -bottom-4 -left-4 glass rounded-2xl px-4 py-3 border-glow animate-float"
-                  style={{ animationDelay: "1s" }}
-                >
-                  <div className="text-lg font-extrabold text-gradient-purple">
-                    &lt; ۵ ثانیه
-                  </div>
-                  <div className="text-xs text-text-muted">سرعت تشخیص</div>
-                </div>
+                {/* عکس واقعی محصول در صورت وجود */}
+                <ProductImage
+                  baseSrc="/images/coin-detector"
+                  alt="دستگاه تشخیص سکه اصل سکه بان"
+                  fallback={null}
+                  containerClassName="absolute inset-0 rounded-3xl overflow-hidden"
+                />
               </div>
             </Reveal>
           </div>
@@ -129,6 +121,67 @@ export default function CoinDetectorPage() {
                   </div>
                   <div className="text-xs text-text-muted">{s.label}</div>
                 </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Gallery */}
+      <section className="relative py-16 sm:py-20 px-5 sm:px-8">
+        <div className="max-w-7xl mx-auto">
+          <Reveal>
+            <div className="text-center mb-12">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-purple-300 bg-purple-500/10 border border-purple-400/20 mb-5">
+                <span className="w-1.5 h-1.5 rounded-full bg-purple-400 animate-pulse-glow" />
+                گالری تصاویر
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight mb-4">
+                بررسی سکه‌های طلا <span className="text-gradient-purple">در عمل</span>
+              </h2>
+              <p className="text-sm sm:text-base text-text-soft leading-7 max-w-2xl mx-auto">
+                نمونه‌هایی واقعی از کنترل و ارزیابی سکه‌های طلا؛ همراه با کاور،
+                شناسنامه و بسته‌بندی اصلی — بدون آسیب به سکه.
+              </p>
+            </div>
+          </Reveal>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              {
+                src: "/images/coin-1.jpg",
+                alt: "کنترل وزن سکه طلا همراه با کاور و شناسنامه",
+                title: "وزن‌کشی دقیق",
+                desc: "کنترل وزن سکه‌های طلا به همراه شناسنامه و کاور، بدون خارج‌کردن سکه از بسته‌بندی.",
+              },
+              {
+                src: "/images/coin-2.jpg",
+                alt: "بررسی سکه در کاور و بسته‌بندی اصلی",
+                title: "بررسی در بسته‌بندی اصلی",
+                desc: "ارزیابی سکه بدون بازکردن کاور و بدون کوچک‌ترین صدمه به سکه یا بسته‌بندی آن.",
+              },
+              {
+                src: "/images/coin-3.jpg",
+                alt: "ارزیابی سکه‌های دارای ضمانت بانکی",
+                title: "سکه‌های دارای ضمانت",
+                desc: "تطبیق مشخصات سکه‌های بانکی با اطلاعات درج‌شده روی بسته‌بندی و شناسنامه.",
+              },
+            ].map((g, i) => (
+              <Reveal key={i} delay={i * 0.1}>
+                <figure className="group overflow-hidden rounded-3xl glass border-glow transition-all duration-500 hover:-translate-y-1.5">
+                  <div className="relative aspect-[4/3] overflow-hidden">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={g.src}
+                      alt={g.alt}
+                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
+                  <figcaption className="p-5">
+                    <h3 className="text-base font-bold text-white mb-2">{g.title}</h3>
+                    <p className="text-sm text-text-soft leading-7">{g.desc}</p>
+                  </figcaption>
+                </figure>
               </Reveal>
             ))}
           </div>

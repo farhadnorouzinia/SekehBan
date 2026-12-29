@@ -133,6 +133,7 @@ export default function HomePage() {
                 ]}
                 imagePlaceholder="PRODUCT IMAGE"
                 imageHint="عکس محصول به‌زودی اضافه می‌شود"
+                imageBaseSrc="/images/smart-lighting"
               />
             </Reveal>
             <Reveal delay={0.2}>
@@ -151,6 +152,7 @@ export default function HomePage() {
                 ]}
                 imagePlaceholder="PRODUCT IMAGE"
                 imageHint="عکس محصول به‌زودی اضافه می‌شود"
+                imageBaseSrc="/images/coin-detector"
               />
             </Reveal>
           </div>

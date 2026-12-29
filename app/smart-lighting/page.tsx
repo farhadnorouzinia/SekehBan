@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import ImagePlaceholder from "@/components/ImagePlaceholder";
+import ProductImage from "@/components/ProductImage";
 import CTASection from "@/components/CTASection";
 
 export const metadata = {
@@ -84,24 +85,15 @@ export default function SmartLightingPage() {
                   label="HSF لایت"
                   hint="عکس محصول به‌زودی اضافه می‌شود"
                   variant="cyan"
-                  height="h-80 sm:h-96"
+                  height="aspect-[4/3]"
                 />
-                {/* Floating stat cards */}
-                <div className="absolute -top-4 -right-4 glass rounded-2xl px-4 py-3 border-glow animate-float">
-                  <div className="text-lg font-extrabold text-gradient-cyan">
-                    صرفه‌جویی
-                  </div>
-                  <div className="text-xs text-text-muted">در مصرف برق</div>
-                </div>
-                <div
-                  className="absolute -bottom-4 -left-4 glass rounded-2xl px-4 py-3 border-glow animate-float"
-                  style={{ animationDelay: "1s" }}
-                >
-                  <div className="text-2xl font-extrabold text-gradient-cyan">
-                    ۱۶ میلیون
-                  </div>
-                  <div className="text-xs text-text-muted">رنگ قابل‌تنظیم</div>
-                </div>
+                {/* عکس واقعی محصول در صورت وجود */}
+                <ProductImage
+                  baseSrc="/images/smart-lighting"
+                  alt="سیستم روشنایی هوشمند HSF لایت"
+                  fallback={null}
+                  containerClassName="absolute inset-0 rounded-3xl overflow-hidden"
+                />
               </div>
             </Reveal>
           </div>

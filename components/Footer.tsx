@@ -40,8 +40,13 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-3 mb-5">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-400 to-purple-600 flex items-center justify-center">
-                <span className="text-sm font-extrabold text-white tracking-tight">HSF</span>
+              <div className="w-12 h-12 rounded-2xl bg-white flex items-center justify-center overflow-hidden">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/logo.png"
+                  alt="لوگوی هوشمند سازه فراسیم"
+                  className="w-full h-full object-contain p-1.5"
+                />
               </div>
               <div className="flex flex-col leading-tight">
                 <span className="text-base font-extrabold text-white">هوشمند سازه فراسیم</span>
