@@ -25,9 +25,9 @@ import ImagePlaceholder from "@/components/ImagePlaceholder";
 import CTASection from "@/components/CTASection";
 
 export const metadata = {
-  title: "دستگاه تشخیص سکه تقلبی HSF کوین‌چک | هوشمند سازه فراسیم",
+  title: "دستگاه تشخیص سکه اصل سکه بان | هوشمند سازه فراسیم",
   description:
-    "دستگاه پیشرفته تشخیص سکه‌های تقلبی از اصل با دقت ۹۹٫۹٪، استفاده از سنسورهای اپتیکی، مغناطیسی و آنالیز آلیاژ. مناسب صرافی‌ها، طلافروشی‌ها و کلکسیونرها.",
+    "سکه بان، دستگاه پیشرفته تشخیص سکه‌های اصل با روش غیرتماسی، بدون صدمه به سکه و حتی بدون نیاز به خارج‌کردن سکه از کاور. مناسب صرافی‌ها، طلافروشی‌ها، کلکسیونرها و همه کسانی که با سکه‌های طلا سروکار دارند.",
 };
 
 export default function CoinDetectorPage() {
@@ -48,35 +48,29 @@ export default function CoinDetectorPage() {
               <Reveal>
                 <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-purple-300 bg-purple-500/10 border border-purple-400/30 mb-6">
                   <Coins className="w-3.5 h-3.5" />
-                  محصول دوم - دستگاه تشخیص سکه تقلبی
+                  محصول دوم - دستگاه تشخیص سکه اصل
                 </span>
               </Reveal>
               <Reveal delay={0.1}>
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-6">
-                  HSF <span className="text-gradient-purple">کوین‌چک</span>
+                  <span className="text-gradient-purple">سکه بان</span>
                   <br />
-                  اصل یا تقلبی؟ با اطمینان تشخیص دهید
+                  تشخیص سکه‌های اصل، سریع و مطمئن
                 </h1>
               </Reveal>
               <Reveal delay={0.2}>
                 <p className="text-base sm:text-lg text-text-soft leading-8 max-w-xl mx-auto lg:mx-0 mb-8">
-                  دستگاه پیشرفته‌ای که با ترکیب چندین سنسور تخصصی، در کمتر از یک
-                  ثانیه و با دقت ۹۹٫۹٪ تشخیص می‌دهد سکه اصل است یا تقلبی. مناسب
-                  برای صرافی‌ها، طلافروشی‌ها، موزه‌ها و کلکسیونرهای حرفه‌ای.
+                  دستگاه پیشرفته تشخیص سکه‌های اصل با روش غیرتماسی و بدون
+                  صدمه‌زدن به سکه‌ها؛ حتی سکه‌های داخل کاور. مناسب صرافی‌ها،
+                  طلافروشی‌ها، کلکسیونرها و همه کسانی که به نحوی با سکه‌های طلا
+                  سروکار دارند.
                 </p>
               </Reveal>
               <Reveal delay={0.3}>
                 <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
                   <Link
-                    href="/contact"
-                    className="btn-glow inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white w-full sm:w-auto justify-center"
-                  >
-                    <Sparkles className="w-4 h-4" />
-                    درخواست دمو و مشاوره
-                  </Link>
-                  <Link
                     href="#features"
-                    className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white glass border-glow hover:bg-white/5 transition w-full sm:w-auto justify-center"
+                    className="btn-glow inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white w-full sm:w-auto justify-center"
                   >
                     مشاهده ویژگی‌ها
                     <ArrowLeft className="w-4 h-4" />
@@ -88,26 +82,26 @@ export default function CoinDetectorPage() {
             <Reveal delay={0.3} y={40}>
               <div className="relative">
                 <ImagePlaceholder
-                  label="HSF کوین‌چک"
+                  label="سکه بان"
                   hint="عکس محصول به‌زودی اضافه می‌شود"
                   variant="purple"
                   height="h-80 sm:h-96"
                 />
                 {/* Floating stat cards */}
                 <div className="absolute -top-4 -right-4 glass rounded-2xl px-4 py-3 border-glow animate-float">
-                  <div className="text-2xl font-extrabold text-gradient-purple">
-                    ۹۹٫۹٪
+                  <div className="text-lg font-extrabold text-gradient-purple">
+                    دقت بالا
                   </div>
-                  <div className="text-xs text-text-muted">دقت تشخیص</div>
+                  <div className="text-xs text-text-muted">در تشخیص اصالت</div>
                 </div>
                 <div
                   className="absolute -bottom-4 -left-4 glass rounded-2xl px-4 py-3 border-glow animate-float"
                   style={{ animationDelay: "1s" }}
                 >
-                  <div className="text-2xl font-extrabold text-gradient-purple">
-                    &lt; ۱ ثانیه
+                  <div className="text-lg font-extrabold text-gradient-purple">
+                    &lt; ۵ ثانیه
                   </div>
-                  <div className="text-xs text-text-muted">سرعت بررسی</div>
+                  <div className="text-xs text-text-muted">سرعت تشخیص</div>
                 </div>
               </div>
             </Reveal>
@@ -120,17 +114,17 @@ export default function CoinDetectorPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { icon: <Gauge className="w-5 h-5" />, value: "۹۹٫۹٪", label: "دقت تشخیص" },
-              { icon: <Zap className="w-5 h-5" />, value: "< ۱ ثانیه", label: "سرعت بررسی" },
+              { icon: <ShieldCheck className="w-5 h-5" />, value: "غیرتماسی", label: "روش تشخیص" },
+              { icon: <Zap className="w-5 h-5" />, value: "< ۵ ثانیه", label: "سرعت تشخیص" },
               { icon: <Database className="w-5 h-5" />, value: "+۵۰۰", label: "سکه در پایگاه داده" },
-              { icon: <Award className="w-5 h-5" />, value: "۲۴ ماه", label: "گارانتی" },
+              { icon: <Award className="w-5 h-5" />, value: "۱۲ ماه", label: "گارانتی" },
             ].map((s, i) => (
               <Reveal key={i} delay={i * 0.08}>
                 <div className="glass rounded-2xl p-5 text-center border-glow">
                   <div className="w-10 h-10 mx-auto rounded-xl bg-purple-500/15 text-purple-300 border border-purple-400/30 flex items-center justify-center mb-3">
                     {s.icon}
                   </div>
-                  <div className="text-xl font-extrabold text-white mb-1">
+                  <div className="text-lg font-extrabold text-white mb-1">
                     {s.value}
                   </div>
                   <div className="text-xs text-text-muted">{s.label}</div>
@@ -150,17 +144,17 @@ export default function CoinDetectorPage() {
               <div className="relative text-center">
                 <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-pink-300 bg-pink-500/10 border border-pink-400/20 mb-5">
                   <span className="w-1.5 h-1.5 rounded-full bg-pink-400 animate-pulse-glow" />
-                  چرا HSF کوین‌چک؟
+                  چرا سکه بان؟
                 </span>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight mb-5">
-                  تقلب سکه‌های{" "}
-                  <span className="text-gradient-purple">رو به افزایش است</span>
+                  اصالت سکه، مهم‌ترین{" "}
+                  <span className="text-gradient-purple">دغدغه بازار سکه</span>
                 </h2>
                 <p className="text-base text-text-soft leading-8 max-w-3xl mx-auto">
-                  با افزایش قیمت سکه‌های طلا و قدیمی، تقلب در این حوزه به‌شدت
-                  افزایش یافته است. سکه‌های تقلبی با ظاهری بسیار شبیه به اصل،
-                  حتی برای چشم متخصص هم قابل تشخیص نیستند. HSF کوین‌چک با
-                  تکیه بر فناوری چندسنسوری، این مشکل را برای همیشه حل می‌کند.
+                  خرید و فروش سکه طلا حساسیت بالایی دارد. تشخیص چشمی اصالت سکه
+                  حتی برای افراد باتجربه هم دشوار است و کوچک‌ترین اشتباه می‌تواند
+                  پرهزینه باشد. سکه بان با تکیه بر فناوری چندسنسوری و روش
+                  غیرتماسی، اصالت سکه را به‌سرعت و بدون هیچ آسیبی مشخص می‌کند.
                 </p>
               </div>
             </div>
@@ -179,11 +173,11 @@ export default function CoinDetectorPage() {
               </span>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-5">
                 تشخیص با{" "}
-                <span className="text-gradient-purple">پنج لایه امنیتی</span>
+                <span className="text-gradient-purple">فناوری پیشرفته</span>
               </h2>
               <p className="text-base sm:text-lg text-text-soft leading-8 max-w-2xl mx-auto">
-                کوین‌چک با ترکیب پنج سنسور تخصصی، هر سکه را از زوایای مختلف
-                بررسی می‌کند و هیچ تقلبی از دید آن پنهان نمی‌ماند.
+                سکه بان با ترکیب چندین سنسور تخصصی، اصالت هر سکه را از زوایای
+                مختلف بررسی می‌کند و نتیجه را در کمتر از ۵ ثانیه اعلام می‌نماید.
               </p>
             </div>
           </Reveal>
@@ -191,24 +185,29 @@ export default function CoinDetectorPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
+                icon: <ShieldCheck className="w-6 h-6" />,
+                title: "روش غیرتماسی",
+                desc: "بدون تماس مستقیم و بدون کوچک‌ترین آسیب به سکه؛ حتی سکه‌های داخل کاور هم بدون باز کردن قابل بررسی هستند.",
+              },
+              {
                 icon: <Scale className="w-6 h-6" />,
-                title: "سنسور وزن دقیق",
-                desc: "وزن سکه را با دقت ۰٫۰۱ گرم اندازه می‌گیرد. سکه‌های تقلبی معمولاً وزن متفاوتی دارند.",
+                title: "سنجش دقیق وزن",
+                desc: "وزن سکه را با دقت بالا اندازه‌گیری و با مشخصات مرجع سکه اصل مقایسه می‌کند.",
               },
               {
                 icon: <ScanLine className="w-6 h-6" />,
                 title: "سنسور اپتیکی پیشرفته",
-                desc: "تصویربرداری با رزولوشن بالا و تطبیق با الگوهای مرجع برای تشخیص جزئیات ظاهری.",
+                desc: "تصویربرداری با رزولوشن بالا و تطبیق با الگوهای مرجع برای بررسی جزئیات ظاهری سکه.",
               },
               {
                 icon: <Magnet className="w-6 h-6" />,
                 title: "سنسور مغناطیسی",
-                desc: "خواص مغناطیسی فلز را بررسی می‌کند. آلیاژهای تقلبی معمولاً رفتار مغناطیسی متفاوتی دارند.",
+                desc: "خواص مغناطیسی آلیاژ سکه را بررسی و با مشخصات سکه اصل تطبیق می‌دهد.",
               },
               {
                 icon: <Cpu className="w-6 h-6" />,
-                title: "آنالیز آلیاژ فلز",
-                desc: "ترکیب شیمیایی فلز را آنالیز می‌کند و با ترکیب مرجع سکه اصل مقایسه می‌نماید.",
+                title: "آنالیز چندگانه مغناطیسی",
+                desc: "ترکیب داده‌های چند سنسور مغناطیسی برای اطمینان از اصالت سکه.",
               },
               {
                 icon: <Database className="w-6 h-6" />,
@@ -218,22 +217,17 @@ export default function CoinDetectorPage() {
               {
                 icon: <Gauge className="w-6 h-6" />,
                 title: "نمایش دیجیتال فوری",
-                desc: "نتیجه بررسی در کمتر از ۱ ثانیه روی نمایشگر دیجیتال نمایش داده می‌شود.",
+                desc: "نتیجه تشخیص در کمتر از ۵ ثانیه روی نمایشگر دیجیتال نمایش داده می‌شود.",
               },
               {
                 icon: <ShieldCheck className="w-6 h-6" />,
                 title: "گزارش قابل ذخیره",
-                desc: "هر بررسی را می‌توانید با تاریخ، ساعت و نتیجه ذخیره و در صورت نیاز چاپ کنید.",
+                desc: "هر تشخیص را می‌توانید با تاریخ، ساعت و نتیجه ذخیره و در صورت نیاز چاپ کنید.",
               },
               {
                 icon: <TrendingUp className="w-6 h-6" />,
                 title: "به‌روزرسانی دوره‌ای",
-                desc: "پایگاه داده دستگاه به‌طور دوره‌ای با سکه‌های جدید و تکنیک‌های جدید تقلب به‌روز می‌شود.",
-              },
-              {
-                icon: <Award className="w-6 h-6" />,
-                title: "استانداردهای بین‌المللی",
-                desc: "تأیید شده توسط آزمایشگاه‌های معتبر و مطابق با استانداردهای جهانی تشخیص سکه.",
+                desc: "پایگاه داده دستگاه به‌طور دوره‌ای با سکه‌های جدید به‌روز می‌شود و در طول گارانتی رایگان است.",
               },
             ].map((f, i) => (
               <Reveal key={i} delay={i * 0.06}>
@@ -266,7 +260,7 @@ export default function CoinDetectorPage() {
                 <span className="text-gradient-purple">اطمینان کامل</span>
               </h2>
               <p className="text-base sm:text-lg text-text-soft leading-8 max-w-2xl mx-auto">
-                کار با کوین‌چک بسیار ساده است. هر کسی بدون نیاز به آموزش تخصصی
+                کار با سکه بان بسیار ساده است. هر کسی بدون نیاز به آموزش تخصصی
                 می‌تواند از آن استفاده کند.
               </p>
             </div>
@@ -280,19 +274,19 @@ export default function CoinDetectorPage() {
               {
                 num: "۰۱",
                 title: "قرار دادن سکه",
-                desc: "سکه را روی سکوی مخصوص دستگاه قرار دهید. دستگاه به‌طور خودکار سکه را شناسایی می‌کند.",
+                desc: "سکه را روی سکوی مخصوص دستگاه قرار دهید. حتی نیازی به خارج‌کردن آن از کاور نیست.",
                 icon: <Coins className="w-6 h-6" />,
               },
               {
                 num: "۰۲",
                 title: "آنالیز خودکار",
-                desc: "دستگاه در کمتر از ۱ ثانیه، سکه را با تمام سنسورها بررسی می‌کند و با پایگاه داده مقایسه می‌نماید.",
+                desc: "دستگاه در کمتر از ۵ ثانیه، سکه را با تمام سنسورها بررسی و با پایگاه داده مقایسه می‌کند.",
                 icon: <Cpu className="w-6 h-6" />,
               },
               {
                 num: "۰۳",
                 title: "نتیجه فوری",
-                desc: "نتیجه «اصل» یا «تقلبی» همراه با درصد اطمینان روی نمایشگر نمایش داده می‌شود.",
+                desc: "نتیجه تشخیص اصالت سکه روی نمایشگر دیجیتال نمایش داده می‌شود.",
                 icon: <ShieldCheck className="w-6 h-6" />,
               },
             ].map((s, i) => (
@@ -338,9 +332,10 @@ export default function CoinDetectorPage() {
               <table className="w-full text-sm">
                 <tbody>
                 {[
-                  ["دقت تشخیص", "۹۹٫۹٪"],
-                  ["زمان بررسی هر سکه", "کمتر از ۱ ثانیه"],
-                  ["دقت سنسور وزن", "۰٫۰۱ گرم"],
+                  ["روش تشخیص", "غیرتماسی، بدون آسیب به سکه"],
+                  ["سازگاری با کاور سکه", "بله، بدون نیاز به خارج‌کردن سکه از کاور"],
+                  ["سرعت تشخیص هر سکه", "کمتر از ۵ ثانیه"],
+                  ["دقت سنجش وزن", "۰٫۰۱ گرم"],
                   ["رزولوشن سنسور اپتیکی", "۵ مگاپیکسل"],
                   ["ظرفیت پایگاه داده", "+۵۰۰ نوع سکه"],
                   ["نمایشگر", "LCD رنگی ۳٫۵ اینچ"],
@@ -349,7 +344,7 @@ export default function CoinDetectorPage() {
                   ["منبع تغذیه", "آداپتور ۱۲ ولت / باتری داخلی"],
                   ["ابعاد دستگاه", "۲۲ × ۱۸ × ۱۲ سانتی‌متر"],
                   ["وزن دستگاه", "۲٫۵ کیلوگرم"],
-                  ["گارانتی", "۲۴ ماه"],
+                  ["گارانتی", "۱۲ ماه"],
                 ].map((row, i) => (
                   <tr
                     key={i}
@@ -384,18 +379,17 @@ export default function CoinDetectorPage() {
                 <span className="text-gradient-purple">چه کسانی مناسب است؟</span>
               </h2>
               <p className="text-base sm:text-lg text-text-soft leading-8 max-w-2xl mx-auto">
-                هر کسی که با سکه‌های طلا، قدیمی یا کلکسیونی سروکار دارد، به
-                کوین‌چک نیاز دارد.
+                هر کسی که با سکه‌های طلا سروکار دارد، به سکه بان نیاز دارد.
               </p>
             </div>
           </Reveal>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
-              { icon: <Landmark className="w-6 h-6" />, title: "صرافی‌ها و بانک‌ها", desc: "بررسی سریع و دقیق سکه‌ها قبل از هر معامله برای جلوگیری از ضرر." },
+              { icon: <Landmark className="w-6 h-6" />, title: "صرافی‌ها و بانک‌ها", desc: "اطمینان از اصالت سکه‌ها قبل از هر معامله." },
               { icon: <Gem className="w-6 h-6" />, title: "طلافروشی‌ها", desc: "اطمینان از اصل بودن سکه‌های دریافتی از مشتریان و تامین‌کنندگان." },
               { icon: <Briefcase className="w-6 h-6" />, title: "کلکسیونرها", desc: "خرید با اطمینان کامل و حفظ ارزش کلکسیون در طول زمان." },
-              { icon: <Building className="w-6 h-6" />, title: "موزه‌ها و گالری‌ها", desc: "احراز هویت و ثبت سکه‌های تاریخی با دقت بالا و گزارش مستند." },
+              { icon: <Building className="w-6 h-6" />, title: "موزه‌ها و گالری‌ها", desc: "احراز اصالت و ثبت سکه‌های تاریخی با دقت بالا و گزارش مستند." },
             ].map((u, i) => (
               <Reveal key={i} delay={i * 0.08}>
                 <div className="group h-full p-7 rounded-2xl glass border-glow text-center transition-all duration-500 hover:-translate-y-1.5 hover:bg-white/5">
@@ -425,7 +419,7 @@ export default function CoinDetectorPage() {
                     مقایسه روش‌های تشخیص
                   </h2>
                   <p className="text-sm text-text-soft">
-                    چرا کوین‌چک از روش‌های سنتی بهتر است؟
+                    چرا سکه بان از روش‌های سنتی بهتر است؟
                   </p>
                 </div>
                 <div className="grid sm:grid-cols-3 gap-5">
@@ -435,7 +429,7 @@ export default function CoinDetectorPage() {
                       چشم انسانی
                     </h4>
                     <p className="text-xs text-text-soft leading-6">
-                      کند، وابسته به تجربه فرد، در برابر تقلب‌های پیشرفته ناتوان
+                      کند، وابسته به تجربه فرد و در معرض خطای انسانی
                     </p>
                   </div>
                   <div className="rounded-2xl bg-yellow-500/5 border border-yellow-400/20 p-6">
@@ -453,10 +447,10 @@ export default function CoinDetectorPage() {
                     </span>
                     <ShieldCheck className="w-8 h-8 text-green-400 mb-3" />
                     <h4 className="text-base font-bold text-white mb-2">
-                      کوین‌چک
+                      سکه بان
                     </h4>
                     <p className="text-xs text-text-soft leading-6">
-                      پنج‌گانه، سریع، دقیق و قابل اعتماد با دقت ۹۹٫۹٪
+                      چندسنسوری، سریع، غیرتماسی، بدون آسیب به سکه و قابل اعتماد
                     </p>
                   </div>
                 </div>
@@ -486,11 +480,15 @@ export default function CoinDetectorPage() {
             {[
               {
                 q: "آیا این دستگاه همه نوع سکه را تشخیص می‌دهد؟",
-                a: "بله. پایگاه داده دستگاه شامل بیش از ۵۰۰ نوع سکه از جمله تمام سکه‌های طیلا، قدیمی و کلکسیونی ایران و جهان است. در صورت نیاز به سکه خاصی که در پایگاه داده نیست، کارشناسان ما آن را اضافه می‌کنند.",
+                a: "بله. پایگاه داده دستگاه شامل بیش از ۵۰۰ نوع سکه از جمله تمام سکه‌های طلا، قدیمی و کلکسیونی ایران و جهان است. در صورت نیاز به سکه خاصی که در پایگاه داده نیست، کارشناسان ما آن را اضافه می‌کنند.",
+              },
+              {
+                q: "آیا تشخیص سکه داخل کاور هم امکان‌پذیر است؟",
+                a: "بله. سکه بان با روش غیرتماسی کار می‌کند و برای تشخیص، نیازی به خارج‌کردن سکه از کاور نیست. این ویژگی از سکه‌های کلکسیونی شما محافظت می‌کند.",
               },
               {
                 q: "دقت دستگاه چقدر است؟",
-                a: "دقت تشخیص دستگاه ۹۹٫۹٪ است. این بدان معناست که از هر ۱۰۰۰ سکه تقلبی، تنها یک مورد ممکن است از تشخیص دستگاه فرار کند که این رقم در مقایسه با روش‌های سنتی بسیار ناچیز است.",
+                a: "سکه بان از ترکیب چندین سنسور تخصصی - شامل سنجش وزن، سنسور اپتیکی و آنالیز چندگانه مغناطیسی - استفاده می‌کند و دقت عملکرد بالایی دارد. نتایج تشخیص به‌صورت کاملاً خودکار و مبتنی بر مقایسه با پایگاه داده سکه‌های مرجع ارائه می‌شود.",
               },
               {
                 q: "آیا برای استفاده از دستگاه آموزش نیاز است؟",
@@ -498,7 +496,7 @@ export default function CoinDetectorPage() {
               },
               {
                 q: "پایگاه داده دستگاه چطور به‌روزرسانی می‌شود؟",
-                a: "پایگاه داده دستگاه از طریق اتصال USB یا Wi-Fi (در مدل‌های مجهز) به‌طور دوره‌ای به‌روزرسانی می‌شود. این به‌روزرسانی‌ها شامل سکه‌های جدید و تکنیک‌های جدید تقلب است و در طول گارانتی رایگان است.",
+                a: "پایگاه داده دستگاه از طریق اتصال USB یا Wi-Fi (در مدل‌های مجهز) به‌طور دوره‌ای به‌روزرسانی می‌شود. این به‌روزرسانی‌ها شامل سکه‌های جدید است و در طول گارانتی رایگان است.",
               },
               {
                 q: "آیا دستگاه برای سکه‌های قدیمی و کمیاب هم کاربرد دارد؟",
@@ -506,7 +504,7 @@ export default function CoinDetectorPage() {
               },
               {
                 q: "گارانتی و خدمات پس از فروش چه مدت است؟",
-                a: "HSF کوین‌چک با ۲۴ ماه گارانتی کامل و ۵ سال خدمات پس از فروش ارائه می‌شود. در صورت بروز هرگونه مشکل، کارشناسان ما در کوتاه‌ترین زمان به شما کمک می‌کنند.",
+                a: "سکه بان با ۱۲ ماه گارانتی کامل و ۱۰ سال خدمات پس از فروش ارائه می‌شود. در صورت بروز هرگونه مشکل، کارشناسان ما در کوتاه‌ترین زمان به شما کمک می‌کنند.",
               },
             ].map((item, i) => (
               <Reveal key={i} delay={i * 0.06}>
@@ -532,9 +530,8 @@ export default function CoinDetectorPage() {
 
       {/* CTA */}
       <CTASection
-        title="آماده خرید کوین‌چک هستید؟"
-        description="همین حالا با کارشناسان هوشمند سازه فراسیم تماس بگیرید تا مشاوره رایگان و دمو حضوری دریافت کنید. از ضررهای احتمالی جلوگیری کنید."
-        primaryLabel="درخواست دمو و مشاوره"
+        title="آماده خرید سکه بان هستید؟"
+        description="برای دریافت اطلاعات بیشتر و استعلام قیمت، در ساعات کاری با ما تماس بگیرید."
         secondaryLabel="مشاهده محصول دیگر"
         secondaryHref="/smart-lighting"
       />

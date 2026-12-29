@@ -8,7 +8,7 @@ interface ProductCardProps {
   badgeColor: "cyan" | "purple";
   icon: ReactNode;
   title: string;
-  subtitle: string;
+  subtitle?: string;
   description: string;
   features: string[];
   imagePlaceholder: string;
@@ -91,13 +91,15 @@ export default function ProductCard({
           {badge}
         </span>
         <h3 className="text-2xl font-extrabold text-white mb-1">{title}</h3>
-        <p
-          className={`text-sm font-medium mb-3 ${
-            isCyan ? "text-cyan-300/80" : "text-purple-300/80"
-          }`}
-        >
-          {subtitle}
-        </p>
+        {subtitle && (
+          <p
+            className={`text-sm font-medium mb-3 ${
+              isCyan ? "text-cyan-300/80" : "text-purple-300/80"
+            }`}
+          >
+            {subtitle}
+          </p>
+        )}
         <p className="text-sm text-text-soft leading-7 mb-5">{description}</p>
 
         <ul className="space-y-2 mb-6">

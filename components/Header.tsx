@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { href: "/", label: "خانه" },
@@ -45,7 +45,7 @@ export default function Header() {
           <div className="flex flex-col leading-tight">
             <span className="text-base font-extrabold text-white">هوشمند سازه فراسیم</span>
             <span className="text-[10px] text-cyan-300/80 tracking-widest font-medium">
-              HOSHMAND SAZE FARASIM
+              HOOSHMAND SAZEH FARASIM
             </span>
           </div>
         </Link>
@@ -77,17 +77,6 @@ export default function Header() {
             );
           })}
         </nav>
-
-        {/* CTA */}
-        <div className="hidden lg:block">
-          <Link
-            href="/contact"
-            className="btn-glow inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold text-white"
-          >
-            درخواست مشاوره
-            <ChevronDown className="w-4 h-4 -rotate-90" />
-          </Link>
-        </div>
 
         {/* Mobile toggle */}
         <button
@@ -127,12 +116,6 @@ export default function Header() {
               </Link>
             );
           })}
-          <Link
-            href="/contact"
-            className="mt-2 btn-glow inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-bold text-white"
-          >
-            درخواست مشاوره
-          </Link>
         </nav>
       </div>
     </header>

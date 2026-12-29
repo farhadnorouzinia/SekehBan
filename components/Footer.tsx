@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, Send } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 
 function InstagramIcon({ className }: { className?: string }) {
   return (
@@ -7,6 +7,15 @@ function InstagramIcon({ className }: { className?: string }) {
       <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
       <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
       <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+    </svg>
+  );
+}
+
+function TelegramIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M22 2 11 13" />
+      <path d="M22 2 15 22l-4-9-9-4 20-7z" />
     </svg>
   );
 }
@@ -37,7 +46,7 @@ export default function Footer() {
               <div className="flex flex-col leading-tight">
                 <span className="text-base font-extrabold text-white">هوشمند سازه فراسیم</span>
                 <span className="text-[10px] text-cyan-300/80 tracking-widest font-medium">
-                  HOSHMAND SAZE FARASIM
+                  HOOSHMAND SAZEH FARASIM
                 </span>
               </div>
             </Link>
@@ -56,7 +65,7 @@ export default function Footer() {
                 { href: "/", label: "خانه" },
                 { href: "/products", label: "محصولات" },
                 { href: "/smart-lighting", label: "سیستم روشنایی هوشمند" },
-                { href: "/coin-detector", label: "دستگاه تشخیص سکه تقلبی" },
+                { href: "/coin-detector", label: "دستگاه تشخیص سکه اصل" },
                 { href: "/contact", label: "تماس با ما" },
               ].map((l) => (
                 <li key={l.href}>
@@ -111,28 +120,14 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Newsletter */}
+          {/* Social */}
           <div>
-            <h4 className="text-white font-bold mb-5 text-base">خبرنامه</h4>
-            <p className="text-sm text-text-soft mb-4 leading-7">
-              برای دریافت آخرین اخبار و پیشنهادات ویژه، ایمیل خود را وارد
-              کنید.
+            <h4 className="text-white font-bold mb-5 text-base">هوشمند سازه فراسیم</h4>
+            <p className="text-sm text-text-soft mb-5 leading-7">
+              برای دریافت آخرین اخبار محصولات و اطلاعات بیشتر، با ما در تماس
+              باشید یا از شبکه‌های اجتماعی ما دیدن کنید.
             </p>
-            <form className="flex gap-2">
-              <input
-                type="email"
-                placeholder="ایمیل شما"
-                className="flex-1 min-w-0 px-3 py-2.5 rounded-xl bg-[#0c1124] border border-[#25305e] text-sm text-white placeholder:text-text-muted focus:outline-none focus:border-cyan-400/60 focus:ring-2 focus:ring-cyan-400/20 transition"
-              />
-              <button
-                type="submit"
-                className="btn-glow w-11 h-11 shrink-0 rounded-xl flex items-center justify-center text-white"
-                aria-label="ارسال"
-              >
-                <Send className="w-4 h-4" />
-              </button>
-            </form>
-            <div className="flex items-center gap-3 mt-5">
+            <div className="flex items-center gap-3">
               <a
                 href="#"
                 className="w-10 h-10 rounded-xl glass flex items-center justify-center text-text-soft hover:text-cyan-300 hover:border-cyan-400/40 transition"
@@ -152,7 +147,7 @@ export default function Footer() {
                 className="w-10 h-10 rounded-xl glass flex items-center justify-center text-text-soft hover:text-cyan-300 hover:border-cyan-400/40 transition"
                 aria-label="تلگرام"
               >
-                <Send className="w-4 h-4" />
+                <TelegramIcon className="w-4 h-4" />
               </a>
             </div>
           </div>

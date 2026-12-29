@@ -4,23 +4,18 @@ import {
   Coins,
   ArrowLeft,
   Sparkles,
-  CheckCircle2,
   Smartphone,
-  Cpu,
   ShieldCheck,
-  TrendingDown,
-  Gauge,
   Zap,
   Award,
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
-import ImagePlaceholder from "@/components/ImagePlaceholder";
 import CTASection from "@/components/CTASection";
 
 export const metadata = {
-  title: "محصولات هوشمند سازه فراسیم | روشنایی هوشمند و تشخیص سکه تقلبی",
+  title: "محصولات هوشمند سازه فراسیم | روشنایی هوشمند و دستگاه تشخیص سکه اصل",
   description:
-    "معرفی کامل محصولات هوشمند سازه فراسیم: سیستم روشنایی هوشمند و دستگاه تشخیص سکه تقلبی. هر محصول صفحه معرفی اختصاصی دارد.",
+    "معرفی کامل محصولات هوشمند سازه فراسیم: سیستم روشنایی هوشمند و دستگاه تشخیص سکه اصل سکه بان. هر محصول صفحه معرفی اختصاصی دارد.",
 };
 
 export default function ProductsPage() {
@@ -52,8 +47,9 @@ export default function ProductsPage() {
           <Reveal delay={0.2}>
             <p className="text-base sm:text-lg text-text-soft leading-8 max-w-2xl mx-auto">
               محصولات هوشمند سازه فراسیم برای دو نیاز اساسی طراحی شده‌اند: کنترل
-              نور و صرفه‌جویی انرژی با سیستم روشنایی هوشمند، و امنیت مالی با
-              دستگاه تشخیص سکه تقلبی. هر محصول را در صفحه اختصاصی خود بررسی کنید.
+              نور و صرفه‌جویی انرژی با سیستم روشنایی هوشمند، و اطمینان از اصالت
+              سکه‌ها با دستگاه تشخیص سکه اصل سکه بان. هر محصول را در صفحه
+              اختصاصی خود بررسی کنید.
             </p>
           </Reveal>
         </div>
@@ -101,16 +97,16 @@ export default function ProductsPage() {
                   </p>
                   <p className="text-sm text-text-soft leading-7 mb-5">
                     سیستمی یکپارچه برای کنترل کامل نور خانه یا محل کار. با موبایل،
-                    صدا یا حضور خود، نور را مطابق سلیقه تنظیم کنید و تا ۶۰٪ در
-                    مصرف برق صرفه‌جویی کنید.
+                    صدا یا حضور خود، نور را مطابق سلیقه تنظیم کنید و در مصرف برق
+                    صرفه‌جویی کنید.
                   </p>
 
                   <div className="grid grid-cols-2 gap-3 mb-6">
                     {[
                       { icon: <Smartphone className="w-4 h-4" />, label: "کنترل از موبایل" },
-                      { icon: <TrendingDown className="w-4 h-4" />, label: "۶۰٪ صرفه‌جویی" },
-                      { icon: <Cpu className="w-4 h-4" />, label: "هوش مصنوعی" },
-                      { icon: <ShieldCheck className="w-4 h-4" />, label: "گارانتی ۲۴ ماه" },
+                      { icon: <ShieldCheck className="w-4 h-4" />, label: "صرفه‌جویی در برق" },
+                      { icon: <Zap className="w-4 h-4" />, label: "سناریوهای هوشمند" },
+                      { icon: <Award className="w-4 h-4" />, label: "گارانتی ۱۲ ماه" },
                     ].map((f, i) => (
                       <div
                         key={i}
@@ -163,23 +159,24 @@ export default function ProductsPage() {
                     محصول دوم
                   </span>
                   <h3 className="text-2xl font-extrabold text-white mb-1">
-                    دستگاه تشخیص سکه تقلبی
+                    دستگاه تشخیص سکه اصل
                   </h3>
                   <p className="text-sm font-medium mb-3 text-purple-300/80">
-                    HSF Coin Detector
+                    سکه بان
                   </p>
                   <p className="text-sm text-text-soft leading-7 mb-5">
-                    دستگاه پیشرفته‌ای که با ترکیب چندین سنسور تخصصی، در کمتر از یک
-                    ثانیه و با دقت ۹۹٫۹٪ تشخیص می‌دهد سکه اصل است یا تقلبی. مناسب
-                    صرافی‌ها، طلافروشی‌ها و کلکسیونرها.
+                    دستگاه پیشرفته تشخیص سکه‌های اصل با روش غیرتماسی، بدون
+                    کوچک‌ترین صدمه به سکه‌ها؛ حتی سکه‌های داخل کاور. مناسب
+                    صرافی‌ها، طلافروشی‌ها، کلکسیونرها و همه کسانی که به نحوی با
+                    سکه‌های طلا سروکار دارند.
                   </p>
 
                   <div className="grid grid-cols-2 gap-3 mb-6">
                     {[
-                      { icon: <Gauge className="w-4 h-4" />, label: "دقت ۹۹٫۹٪" },
-                      { icon: <Zap className="w-4 h-4" />, label: "زمان < ۱ ثانیه" },
-                      { icon: <Cpu className="w-4 h-4" />, label: "۵ سنسور تخصصی" },
-                      { icon: <Award className="w-4 h-4" />, label: "گارانتی ۲۴ ماه" },
+                      { icon: <ShieldCheck className="w-4 h-4" />, label: "دقت بالا در تشخیص" },
+                      { icon: <Zap className="w-4 h-4" />, label: "سرعت تشخیص < ۵ ثانیه" },
+                      { icon: <Coins className="w-4 h-4" />, label: "آنالیز چندگانه مغناطیسی" },
+                      { icon: <Award className="w-4 h-4" />, label: "گارانتی ۱۲ ماه" },
                     ].map((f, i) => (
                       <div
                         key={i}
@@ -213,9 +210,9 @@ export default function ProductsPage() {
               <div className="relative grid grid-cols-2 lg:grid-cols-4 gap-6">
                 {[
                   { value: "۲", label: "محصول تخصصی", icon: <Sparkles className="w-5 h-5" /> },
-                  { value: "۹۹٫۹٪", label: "دقت تشخیص", icon: <Gauge className="w-5 h-5" /> },
-                  { value: "۶۰٪", label: "صرفه‌جویی انرژی", icon: <TrendingDown className="w-5 h-5" /> },
-                  { value: "+۵۰۰", label: "مشتری فعال", icon: <CheckCircle2 className="w-5 h-5" /> },
+                  { value: "< ۵ ثانیه", label: "سرعت تشخیص سکه", icon: <Zap className="w-5 h-5" /> },
+                  { value: "۱۲ ماه", label: "گارانتی", icon: <Award className="w-5 h-5" /> },
+                  { value: "۱۰ سال", label: "خدمات پس از فروش", icon: <ShieldCheck className="w-5 h-5" /> },
                 ].map((s, i) => (
                   <div key={i} className="text-center">
                     <div className="w-11 h-11 mx-auto rounded-xl bg-gradient-to-br from-cyan-500/15 to-purple-500/15 border border-cyan-400/30 text-cyan-300 flex items-center justify-center mb-3">
@@ -235,9 +232,8 @@ export default function ProductsPage() {
 
       {/* CTA */}
       <CTASection
-        title="سوالی دارید؟ مشاوره رایگان دریافت کنید"
-        description="کارشناسان هوشمند سازه فراسیم آماده پاسخگویی به سوالات شما و ارائه مشاوره تخصصی درباره محصولات هستند."
-        primaryLabel="درخواست مشاوره رایگان"
+        title="برای دریافت اطلاعات بیشتر با ما در تماس باشید"
+        description="کارشناسان هوشمند سازه فراسیم در ساعات کاری، آماده پاسخگویی به سوالات شما درباره محصولات هستند."
         secondaryLabel="بازگشت به خانه"
         secondaryHref="/"
       />

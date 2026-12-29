@@ -9,7 +9,6 @@ import {
   TrendingDown,
   Wifi,
   ShieldCheck,
-  Sparkles,
   CheckCircle2,
   ArrowLeft,
   Sun,
@@ -28,7 +27,7 @@ import CTASection from "@/components/CTASection";
 export const metadata = {
   title: "سیستم هوشمند روشنایی HSF لایت | هوشمند سازه فراسیم",
   description:
-    "سیستم یکپارچه روشنایی هوشمند HSF لایت با کنترل از راه دور، سنسور حرکت، تنظیم شدت و رنگ نور و سناریوهای هوشمند. کاهش مصرف برق تا ۶۰٪.",
+    "سیستم یکپارچه روشنایی هوشمند HSF لایت با کنترل از راه دور، سنسور حرکت، تنظیم شدت و رنگ نور و سناریوهای هوشمند و صرفه‌جویی در مصرف برق.",
 };
 
 export default function SmartLightingPage() {
@@ -63,22 +62,14 @@ export default function SmartLightingPage() {
                 <p className="text-base sm:text-lg text-text-soft leading-8 max-w-xl mx-auto lg:mx-0 mb-8">
                   سیستمی یکپارچه که کنترل کامل نور خانه یا محل کار شما را در دستان
                   شما قرار می‌دهد. با موبایل، صدا یا حتی حضورتان، نور را مطابق
-                  سلیقه و نیاز خود تنظیم کنید و تا ۶۰٪ در مصرف برق صرفه‌جویی
-                  کنید.
+                  سلیقه و نیاز خود تنظیم کنید و در مصرف برق صرفه‌جویی کنید.
                 </p>
               </Reveal>
               <Reveal delay={0.3}>
                 <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
                   <Link
-                    href="/contact"
-                    className="btn-glow inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white w-full sm:w-auto justify-center"
-                  >
-                    <Sparkles className="w-4 h-4" />
-                    درخواست دمو و مشاوره
-                  </Link>
-                  <Link
                     href="#features"
-                    className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white glass border-glow hover:bg-white/5 transition w-full sm:w-auto justify-center"
+                    className="btn-glow inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white w-full sm:w-auto justify-center"
                   >
                     مشاهده ویژگی‌ها
                     <ArrowLeft className="w-4 h-4" />
@@ -97,10 +88,10 @@ export default function SmartLightingPage() {
                 />
                 {/* Floating stat cards */}
                 <div className="absolute -top-4 -right-4 glass rounded-2xl px-4 py-3 border-glow animate-float">
-                  <div className="text-2xl font-extrabold text-gradient-cyan">
-                    ۶۰٪
+                  <div className="text-lg font-extrabold text-gradient-cyan">
+                    صرفه‌جویی
                   </div>
-                  <div className="text-xs text-text-muted">کاهش مصرف</div>
+                  <div className="text-xs text-text-muted">در مصرف برق</div>
                 </div>
                 <div
                   className="absolute -bottom-4 -left-4 glass rounded-2xl px-4 py-3 border-glow animate-float"
@@ -122,9 +113,9 @@ export default function SmartLightingPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { icon: <TrendingDown className="w-5 h-5" />, value: "۶۰٪", label: "صرفه‌جویی انرژی" },
+              { icon: <TrendingDown className="w-5 h-5" />, value: "بهینه", label: "مدیریت مصرف انرژی" },
               { icon: <Palette className="w-5 h-5" />, value: "۱۶ میلیون", label: "رنگ قابل‌تنظیم" },
-              { icon: <Timer className="w-5 h-5" />, value: "۲۴ ماه", label: "گارانتی" },
+              { icon: <Timer className="w-5 h-5" />, value: "۱۲ ماه", label: "گارانتی" },
               { icon: <Wifi className="w-5 h-5" />, value: "Wi-Fi", label: "اتصال بی‌سیم" },
             ].map((s, i) => (
               <Reveal key={i} delay={i * 0.08}>
@@ -203,7 +194,7 @@ export default function SmartLightingPage() {
               {
                 icon: <TrendingDown className="w-6 h-6" />,
                 title: "صرفه‌جویی هوشمند",
-                desc: "با تشخیص حضور و تنظیم خودکار نور، مصرف انرژی شما تا ۶۰٪ کاهش می‌یابد.",
+                desc: "با تشخیص حضور و تنظیم خودکار نور، مصرف انرژی شما به‌طور هوشمند و قابل توجه کاهش می‌یابد.",
               },
               {
                 icon: <ShieldCheck className="w-6 h-6" />,
@@ -323,7 +314,7 @@ export default function SmartLightingPage() {
                   ["نوع اتصال", "بی‌سیم، بدون نیاز به سیم‌کشی جدید"],
                   ["پشتیبانی از دستیار صوتی", "بله (Google Assistant, Alexa)"],
                   ["اپلیکیشن موبایل", "iOS 12+ و Android 7+"],
-                  ["گارانتی", "۲۴ ماه"],
+                  ["گارانتی", "۱۲ ماه"],
                   ["استانداردها", "CE, RoHS, IP44"],
                 ].map((row, i) => (
                   <tr
@@ -449,7 +440,7 @@ export default function SmartLightingPage() {
               },
               {
                 q: "چقدر در مصرف برق صرفه‌جویی می‌شود؟",
-                a: "بسته به نوع استفاده و تنظیمات، می‌توانید بین ۴۰٪ تا ۶۰٪ در مصرف برق روشنایی صرفه‌جویی کنید. سنسورهای حرکت و تنظیم خودکار نور، نقش اصلی در این صرفه‌جویی دارند.",
+                a: "بسته به نوع استفاده و تنظیمات، سنسورهای حرکت و تنظیم خودکار نور به صرفه‌جویی قابل توجهی در مصرف برق روشنایی کمک می‌کنند.",
               },
               {
                 q: "اگر اینترنت قطع شود چه اتفاقی می‌افتد؟",
@@ -457,7 +448,7 @@ export default function SmartLightingPage() {
               },
               {
                 q: "آیا گارانتی و خدمات پس از فروش دارد؟",
-                a: "بله، HSF لایت با ۲۴ ماه گارانتی کامل و ۱۰ سال خدمات پس از فروش ارائه می‌شود. در صورت بروز هرگونه مشکل، تیم پشتیبانی ما در کوتاه‌ترین زمان به شما کمک می‌کند.",
+                a: "بله، HSF لایت با ۱۲ ماه گارانتی کامل و ۱۰ سال خدمات پس از فروش ارائه می‌شود. در صورت بروز هرگونه مشکل، تیم پشتیبانی ما در کوتاه‌ترین زمان به شما کمک می‌کند.",
               },
             ].map((item, i) => (
               <Reveal key={i} delay={i * 0.06}>
@@ -484,8 +475,7 @@ export default function SmartLightingPage() {
       {/* CTA */}
       <CTASection
         title="آماده روشنایی هوشمند هستید؟"
-        description="همین حالا با کارشناسان هوشمند سازه فراسیم تماس بگیرید تا مشاوره رایگان و دمو حضوری دریافت کنید."
-        primaryLabel="درخواست دمو و مشاوره"
+        description="برای دریافت اطلاعات بیشتر و استعلام قیمت، در ساعات کاری با ما تماس بگیرید."
         secondaryLabel="مشاهده محصول دیگر"
         secondaryHref="/coin-detector"
       />
