@@ -171,7 +171,7 @@ export default function CoinDetectorPage() {
             ].map((g, i) => (
               <Reveal key={i} delay={i * 0.1}>
                 <figure className="group overflow-hidden rounded-3xl glass border-glow transition-all duration-500 hover:-translate-y-1.5">
-                  <div className="checker-bg relative aspect-[4/3] p-3">
+                  <div className=" relative aspect-[4/3] p-3">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={g.src}
