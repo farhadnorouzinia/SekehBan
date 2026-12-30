@@ -33,13 +33,13 @@ export default function ProductsPage() {
 
         <div className="relative max-w-5xl mx-auto text-center">
           <Reveal>
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/30 mb-6">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/40 mb-6">
               <Sparkles className="w-3.5 h-3.5" />
               محصولات هوشمند سازه فراسیم
             </span>
           </Reveal>
           <Reveal delay={0.1}>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.15] mb-6">
               دو راهکار هوشمند،
               <br />
               <span className="text-gradient">دو نیاز متفاوت</span>
@@ -66,21 +66,21 @@ export default function ProductsPage() {
                 href="/smart-lighting"
                 className="group relative block overflow-hidden rounded-3xl glass border-glow transition-all duration-500 hover:-translate-y-2 h-full"
               >
-                <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-[#0a1a35] via-[#0a1530] to-[#0c0a30]">
+                <div className="relative aspect-[5/4] overflow-hidden bg-gradient-to-br from-cyan-50 via-white to-sky-50">
                   <div className="absolute inset-0 grid-bg opacity-30" />
-                  <div className="absolute -top-12 -right-12 w-48 h-48 rounded-full blur-3xl opacity-50 animate-beam bg-cyan-500" />
+                  <div className="absolute -top-12 -right-12 w-48 h-48 rounded-full blur-3xl opacity-25 animate-beam bg-cyan-500" />
                   <div
-                    className="absolute -bottom-12 -left-12 w-48 h-48 rounded-full blur-3xl opacity-30 animate-beam bg-blue-500"
+                    className="absolute -bottom-12 -left-12 w-48 h-48 rounded-full blur-3xl opacity-20 animate-beam bg-blue-500"
                     style={{ animationDelay: "1.5s" }}
                   />
                   <div className="relative h-full flex flex-col items-center justify-center text-center px-6">
-                    <div className="w-20 h-20 rounded-3xl flex items-center justify-center mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3 bg-gradient-to-br from-cyan-400/30 to-blue-500/30 border border-cyan-400/40 shadow-[0_0_40px_-8px_rgba(0,229,255,0.6)]">
-                      <Lightbulb className="w-10 h-10 text-cyan-300" />
+                    <div className="w-20 h-20 rounded-3xl flex items-center justify-center mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3 bg-gradient-to-br from-cyan-400/30 to-blue-500/30 border border-cyan-500/40 shadow-[0_12px_36px_-10px_rgba(8,145,178,0.45)]">
+                      <Lightbulb className="w-10 h-10 text-cyan-700" />
                     </div>
                     <p className="text-xs text-text-muted tracking-widest">
                       PRODUCT IMAGE
                     </p>
-                    <p className="text-sm mt-1 font-medium text-cyan-300/70">
+                    <p className="text-sm mt-1 font-medium text-cyan-700">
                       عکس محصول به‌زودی اضافه می‌شود
                     </p>
                   </div>
@@ -94,13 +94,13 @@ export default function ProductsPage() {
                 </div>
 
                 <div className="p-7">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold mb-3 bg-cyan-500/15 text-cyan-300 border border-cyan-400/30">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold mb-3 bg-cyan-500/15 text-cyan-700 border border-cyan-500/40">
                     محصول اول
                   </span>
-                  <h3 className="text-2xl font-extrabold text-white mb-1">
+                  <h3 className="text-2xl font-extrabold text-slate-900 mb-1">
                     سیستم روشنایی هوشمند
                   </h3>
-                  <p className="text-sm font-medium mb-3 text-cyan-300/80">
+                  <p className="text-sm font-medium mb-3 text-cyan-700">
                     HSF Smart Lighting
                   </p>
                   <p className="text-sm text-text-soft leading-7 mb-5">
@@ -120,7 +120,7 @@ export default function ProductsPage() {
                         key={i}
                         className="flex items-center gap-2 text-xs text-text-soft"
                       >
-                        <span className="w-7 h-7 shrink-0 rounded-lg bg-cyan-500/10 text-cyan-300 border border-cyan-400/20 flex items-center justify-center">
+                        <span className="w-7 h-7 shrink-0 rounded-lg bg-cyan-500/10 text-cyan-700 border border-cyan-500/30 flex items-center justify-center">
                           {f.icon}
                         </span>
                         {f.label}
@@ -128,7 +128,7 @@ export default function ProductsPage() {
                     ))}
                   </div>
 
-                  <div className="inline-flex items-center gap-2 text-sm font-bold text-cyan-300 transition-all group-hover:gap-3">
+                  <div className="inline-flex items-center gap-2 text-sm font-bold text-cyan-700 transition-all group-hover:gap-3">
                     مشاهده صفحه محصول
                     <ArrowLeft className="w-4 h-4" />
                   </div>
@@ -142,21 +142,21 @@ export default function ProductsPage() {
                 href="/coin-detector"
                 className="group relative block overflow-hidden rounded-3xl glass border-glow transition-all duration-500 hover:-translate-y-2 h-full"
               >
-                <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-[#1a0a35] via-[#1a0a30] to-[#0c0a30]">
+                <div className="relative aspect-[5/4] overflow-hidden bg-gradient-to-br from-purple-50 via-white to-fuchsia-50">
                   <div className="absolute inset-0 grid-bg opacity-30" />
-                  <div className="absolute -top-12 -right-12 w-48 h-48 rounded-full blur-3xl opacity-50 animate-beam bg-purple-500" />
+                  <div className="absolute -top-12 -right-12 w-48 h-48 rounded-full blur-3xl opacity-25 animate-beam bg-purple-500" />
                   <div
-                    className="absolute -bottom-12 -left-12 w-48 h-48 rounded-full blur-3xl opacity-30 animate-beam bg-pink-500"
+                    className="absolute -bottom-12 -left-12 w-48 h-48 rounded-full blur-3xl opacity-20 animate-beam bg-pink-500"
                     style={{ animationDelay: "1.5s" }}
                   />
                   <div className="relative h-full flex flex-col items-center justify-center text-center px-6">
-                    <div className="w-20 h-20 rounded-3xl flex items-center justify-center mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3 bg-gradient-to-br from-purple-400/30 to-pink-500/30 border border-purple-400/40 shadow-[0_0_40px_-8px_rgba(168,85,247,0.6)]">
-                      <Coins className="w-10 h-10 text-purple-300" />
+                    <div className="w-20 h-20 rounded-3xl flex items-center justify-center mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3 bg-gradient-to-br from-purple-400/30 to-pink-500/30 border border-purple-500/40 shadow-[0_12px_36px_-10px_rgba(124,58,237,0.45)]">
+                      <Coins className="w-10 h-10 text-purple-700" />
                     </div>
                     <p className="text-xs text-text-muted tracking-widest">
                       PRODUCT IMAGE
                     </p>
-                    <p className="text-sm mt-1 font-medium text-purple-300/70">
+                    <p className="text-sm mt-1 font-medium text-purple-700">
                       عکس محصول به‌زودی اضافه می‌شود
                     </p>
                   </div>
@@ -170,13 +170,13 @@ export default function ProductsPage() {
                 </div>
 
                 <div className="p-7">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold mb-3 bg-purple-500/15 text-purple-300 border border-purple-400/30">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold mb-3 bg-purple-500/15 text-purple-700 border border-purple-500/40">
                     محصول دوم
                   </span>
-                  <h3 className="text-2xl font-extrabold text-white mb-1">
+                  <h3 className="text-2xl font-extrabold text-slate-900 mb-1">
                     دستگاه تشخیص سکه اصل
                   </h3>
-                  <p className="text-sm font-medium mb-3 text-purple-300/80">
+                  <p className="text-sm font-medium mb-3 text-purple-700">
                     سکه بان
                   </p>
                   <p className="text-sm text-text-soft leading-7 mb-5">
@@ -197,7 +197,7 @@ export default function ProductsPage() {
                         key={i}
                         className="flex items-center gap-2 text-xs text-text-soft"
                       >
-                        <span className="w-7 h-7 shrink-0 rounded-lg bg-purple-500/10 text-purple-300 border border-purple-400/20 flex items-center justify-center">
+                        <span className="w-7 h-7 shrink-0 rounded-lg bg-purple-500/10 text-purple-700 border border-purple-500/30 flex items-center justify-center">
                           {f.icon}
                         </span>
                         {f.label}
@@ -205,7 +205,7 @@ export default function ProductsPage() {
                     ))}
                   </div>
 
-                  <div className="inline-flex items-center gap-2 text-sm font-bold text-purple-300 transition-all group-hover:gap-3">
+                  <div className="inline-flex items-center gap-2 text-sm font-bold text-purple-700 transition-all group-hover:gap-3">
                     مشاهده صفحه محصول
                     <ArrowLeft className="w-4 h-4" />
                   </div>
@@ -230,7 +230,7 @@ export default function ProductsPage() {
                   { value: "۱۰ سال", label: "خدمات پس از فروش", icon: <ShieldCheck className="w-5 h-5" /> },
                 ].map((s, i) => (
                   <div key={i} className="text-center">
-                    <div className="w-11 h-11 mx-auto rounded-xl bg-gradient-to-br from-cyan-500/15 to-purple-500/15 border border-cyan-400/30 text-cyan-300 flex items-center justify-center mb-3">
+                    <div className="w-11 h-11 mx-auto rounded-xl bg-gradient-to-br from-cyan-500/15 to-purple-500/15 border border-cyan-500/40 text-cyan-700 flex items-center justify-center mb-3">
                       {s.icon}
                     </div>
                     <div className="text-2xl sm:text-3xl font-extrabold text-gradient mb-1">

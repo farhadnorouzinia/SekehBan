@@ -27,13 +27,13 @@ export default function ContactPage() {
 
         <div className="relative max-w-5xl mx-auto text-center">
           <Reveal>
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/30 mb-6">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/40 mb-6">
               <Sparkles className="w-3.5 h-3.5" />
               تماس با ما
             </span>
           </Reveal>
           <Reveal delay={0.1}>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.15] mb-6">
               <span className="text-gradient">منتظر شنیدن</span>
               <br />
               صدای شما هستیم
@@ -87,20 +87,20 @@ export default function ContactPage() {
                 <div
                   className={`w-11 h-11 rounded-xl flex items-center justify-center mb-4 ${
                     c.color === "cyan"
-                      ? "bg-cyan-500/15 text-cyan-300 border border-cyan-400/30"
-                      : "bg-purple-500/15 text-purple-300 border border-purple-400/30"
+                      ? "bg-cyan-500/15 text-cyan-700 border border-cyan-500/40"
+                      : "bg-purple-500/15 text-purple-700 border border-purple-500/40"
                   }`}
                 >
                   {c.icon}
                 </div>
-                <h3 className="text-sm font-bold text-white mb-1">{c.title}</h3>
+                <h3 className="text-sm font-bold text-slate-900 mb-1">{c.title}</h3>
                 <p
                   className="text-sm font-semibold mb-1"
                   dir={c.title === "ایمیل" || c.title === "تلفن تماس" ? "ltr" : "rtl"}
                 >
                   <span
                     className={
-                      c.color === "cyan" ? "text-cyan-200" : "text-purple-200"
+                      c.color === "cyan" ? "text-cyan-600" : "text-purple-600"
                     }
                   >
                     {c.value}
@@ -118,45 +118,45 @@ export default function ContactPage() {
         <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-6">
           <Reveal>
             <div className="rounded-3xl glass border-glow p-7 h-full">
-              <h3 className="text-lg font-bold text-white mb-5">
+              <h3 className="text-lg font-bold text-slate-900 mb-5">
                 راه‌های ارتباطی سریع
               </h3>
               <div className="space-y-3">
                 <a
                   href="tel:+982122877970"
-                  className="flex items-center gap-3 p-4 rounded-xl bg-white/[0.02] border border-[#25305e] hover:border-cyan-400/40 hover:bg-cyan-500/5 transition"
+                  className="flex items-center gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-cyan-500/50 hover:bg-cyan-500/5 transition"
                 >
-                  <span className="w-10 h-10 rounded-lg bg-cyan-500/15 text-cyan-300 border border-cyan-400/30 flex items-center justify-center">
+                  <span className="w-10 h-10 rounded-lg bg-cyan-500/15 text-cyan-700 border border-cyan-500/40 flex items-center justify-center">
                     <Phone className="w-4 h-4" />
                   </span>
                   <div>
                     <div className="text-xs text-text-muted">تماس تلفنی</div>
-                    <div dir="ltr" className="text-sm font-semibold text-white text-right">
+                    <div dir="ltr" className="text-sm font-semibold text-slate-900 text-right">
                       ۰۲۱-۲۲۸۷۷۹۷۰
                     </div>
                   </div>
                 </a>
                 <a
                   href="mailto:info@hsf-co.ir"
-                  className="flex items-center gap-3 p-4 rounded-xl bg-white/[0.02] border border-[#25305e] hover:border-purple-400/40 hover:bg-purple-500/5 transition"
+                  className="flex items-center gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-purple-500/50 hover:bg-purple-500/5 transition"
                 >
-                  <span className="w-10 h-10 rounded-lg bg-purple-500/15 text-purple-300 border border-purple-400/30 flex items-center justify-center">
+                  <span className="w-10 h-10 rounded-lg bg-purple-500/15 text-purple-700 border border-purple-500/40 flex items-center justify-center">
                     <Mail className="w-4 h-4" />
                   </span>
                   <div>
                     <div className="text-xs text-text-muted">ایمیل</div>
-                    <div dir="ltr" className="text-sm font-semibold text-white text-right">
+                    <div dir="ltr" className="text-sm font-semibold text-slate-900 text-right">
                       info@hsf-co.ir
                     </div>
                   </div>
                 </a>
-                <div className="flex items-start gap-3 p-4 rounded-xl bg-white/[0.02] border border-[#25305e]">
-                  <span className="w-10 h-10 shrink-0 rounded-lg bg-pink-500/15 text-pink-300 border border-pink-400/30 flex items-center justify-center">
+                <div className="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                  <span className="w-10 h-10 shrink-0 rounded-lg bg-pink-500/15 text-pink-700 border border-pink-400/30 flex items-center justify-center">
                     <MapPin className="w-4 h-4" />
                   </span>
                   <div>
                     <div className="text-xs text-text-muted mb-1">آدرس دفتر</div>
-                    <div className="text-sm font-semibold text-white leading-6">
+                    <div className="text-sm font-semibold text-slate-900 leading-6">
                       تهران، خیابان شریعتی، بالاتر از سیدخندان، خیابان خواجه
                       عبدالله انصاری، پلاک ۱۷۴، بلوک ۲، واحد ۱۴
                     </div>
@@ -168,7 +168,7 @@ export default function ContactPage() {
 
           <Reveal delay={0.1}>
             <div className="rounded-3xl glass border-glow p-7 h-full">
-              <h3 className="text-lg font-bold text-white mb-4">
+              <h3 className="text-lg font-bold text-slate-900 mb-4">
                 ساعات کاری
               </h3>
               <ul className="space-y-2.5 text-sm">
@@ -179,14 +179,14 @@ export default function ContactPage() {
                 ].map((s, i) => (
                   <li
                     key={i}
-                    className="flex items-center justify-between gap-3 pb-2.5 border-b border-[#25305e] last:border-0 last:pb-0"
+                    className="flex items-center justify-between gap-3 pb-2.5 border-b border-slate-200 last:border-0 last:pb-0"
                   >
                     <span className="text-text-soft">{s.day}</span>
                     <span
                       className={`font-semibold ${
                         s.time === "تعطیل"
-                          ? "text-pink-400"
-                          : "text-cyan-300"
+                          ? "text-pink-600"
+                          : "text-cyan-700"
                       }`}
                     >
                       {s.time}
@@ -194,7 +194,7 @@ export default function ContactPage() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-6 p-4 rounded-xl bg-cyan-500/5 border border-cyan-400/20">
+              <div className="mt-6 p-4 rounded-xl bg-cyan-500/5 border border-cyan-500/30">
                 <p className="text-xs text-text-soft leading-6">
                   برای دریافت اطلاعات درباره محصولات HSF لایت و سکه بان، در
                   ساعات کاری با ما تماس بگیرید یا از صفحه محصولات دیدن کنید.

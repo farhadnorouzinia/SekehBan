@@ -39,21 +39,21 @@ export default function ProductCard({
     >
       {/* Image placeholder area */}
       <div
-        className={`relative aspect-[4/3] overflow-hidden ${
+        className={`relative aspect-[5/4] overflow-hidden ${
           isCyan
-            ? "bg-gradient-to-br from-[#0a1a35] via-[#0a1530] to-[#0c0a30]"
-            : "bg-gradient-to-br from-[#1a0a35] via-[#1a0a30] to-[#0c0a30]"
+            ? "bg-gradient-to-br from-cyan-50 via-white to-sky-50"
+            : "bg-gradient-to-br from-purple-50 via-white to-fuchsia-50"
         }`}
       >
         <div className="absolute inset-0 grid-bg opacity-30" />
         {/* Animated glow orbs */}
         <div
-          className={`absolute -top-12 -right-12 w-48 h-48 rounded-full blur-3xl opacity-50 animate-beam ${
+          className={`absolute -top-12 -right-12 w-48 h-48 rounded-full blur-3xl opacity-25 animate-beam ${
             isCyan ? "bg-cyan-500" : "bg-purple-500"
           }`}
         />
         <div
-          className={`absolute -bottom-12 -left-12 w-48 h-48 rounded-full blur-3xl opacity-30 animate-beam ${
+          className={`absolute -bottom-12 -left-12 w-48 h-48 rounded-full blur-3xl opacity-20 animate-beam ${
             isCyan ? "bg-blue-500" : "bg-pink-500"
           }`}
           style={{ animationDelay: "1.5s" }}
@@ -64,8 +64,8 @@ export default function ProductCard({
           <div
             className={`w-20 h-20 rounded-3xl flex items-center justify-center mb-4 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3 ${
               isCyan
-                ? "bg-gradient-to-br from-cyan-400/30 to-blue-500/30 border border-cyan-400/40 shadow-[0_0_40px_-8px_rgba(0,229,255,0.6)]"
-                : "bg-gradient-to-br from-purple-400/30 to-pink-500/30 border border-purple-400/40 shadow-[0_0_40px_-8px_rgba(168,85,247,0.6)]"
+                ? "bg-gradient-to-br from-cyan-400/30 to-blue-500/30 border border-cyan-500/40 shadow-[0_12px_36px_-10px_rgba(8,145,178,0.45)]"
+                : "bg-gradient-to-br from-purple-400/30 to-pink-500/30 border border-purple-500/40 shadow-[0_12px_36px_-10px_rgba(124,58,237,0.45)]"
             }`}
           >
             {icon}
@@ -75,7 +75,7 @@ export default function ProductCard({
           </p>
           <p
             className={`text-sm mt-1 font-medium ${
-              isCyan ? "text-cyan-300/70" : "text-purple-300/70"
+              isCyan ? "text-cyan-700" : "text-purple-700"
             }`}
           >
             {imageHint}
@@ -98,17 +98,17 @@ export default function ProductCard({
         <span
           className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold mb-3 ${
             isCyan
-              ? "bg-cyan-500/15 text-cyan-300 border border-cyan-400/30"
-              : "bg-purple-500/15 text-purple-300 border border-purple-400/30"
+              ? "bg-cyan-500/15 text-cyan-700 border border-cyan-500/40"
+              : "bg-purple-500/15 text-purple-700 border border-purple-500/40"
           }`}
         >
           {badge}
         </span>
-        <h3 className="text-2xl font-extrabold text-white mb-1">{title}</h3>
+        <h3 className="text-2xl font-extrabold text-slate-900 mb-1">{title}</h3>
         {subtitle && (
           <p
             className={`text-sm font-medium mb-3 ${
-              isCyan ? "text-cyan-300/80" : "text-purple-300/80"
+              isCyan ? "text-cyan-700" : "text-purple-700"
             }`}
           >
             {subtitle}
@@ -131,7 +131,7 @@ export default function ProductCard({
 
         <div
           className={`inline-flex items-center gap-2 text-sm font-bold transition-all group-hover:gap-3 ${
-            isCyan ? "text-cyan-300" : "text-purple-300"
+            isCyan ? "text-cyan-700" : "text-purple-700"
           }`}
         >
           مشاهده جزئیات محصول

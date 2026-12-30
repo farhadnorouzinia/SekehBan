@@ -47,13 +47,13 @@ export default function SmartLightingPage() {
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
             <div className="text-center lg:text-right">
               <Reveal>
-                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/30 mb-6">
+                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/40 mb-6">
                   <Lightbulb className="w-3.5 h-3.5" />
                   محصول اول - سیستم روشنایی هوشمند
                 </span>
               </Reveal>
               <Reveal delay={0.1}>
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-6">
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.15] mb-6">
                   HSF <span className="text-gradient-cyan">لایت</span>
                   <br />
                   روشنایی هوشمند، زندگی هوشمندتر
@@ -85,7 +85,7 @@ export default function SmartLightingPage() {
                   label="HSF لایت"
                   hint="عکس محصول به‌زودی اضافه می‌شود"
                   variant="cyan"
-                  height="aspect-[4/3]"
+                  height="aspect-[5/4]"
                 />
                 {/* عکس واقعی محصول در صورت وجود */}
                 <ProductImage
@@ -112,10 +112,10 @@ export default function SmartLightingPage() {
             ].map((s, i) => (
               <Reveal key={i} delay={i * 0.08}>
                 <div className="glass rounded-2xl p-5 text-center border-glow">
-                  <div className="w-10 h-10 mx-auto rounded-xl bg-cyan-500/15 text-cyan-300 border border-cyan-400/30 flex items-center justify-center mb-3">
+                  <div className="w-10 h-10 mx-auto rounded-xl bg-cyan-500/15 text-cyan-700 border border-cyan-500/40 flex items-center justify-center mb-3">
                     {s.icon}
                   </div>
-                  <div className="text-2xl font-extrabold text-white mb-1">
+                  <div className="text-2xl font-extrabold text-slate-900 mb-1">
                     {s.value}
                   </div>
                   <div className="text-xs text-text-muted">{s.label}</div>
@@ -131,11 +131,11 @@ export default function SmartLightingPage() {
         <div className="max-w-7xl mx-auto">
           <Reveal>
             <div className="text-center mb-14">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/20 mb-5">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/30 mb-5">
                 <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse-glow" />
                 ویژگی‌های کلیدی
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-5">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-5">
                 همه چیز در یک{" "}
                 <span className="text-gradient-cyan">سیستم هوشمند</span>
               </h2>
@@ -195,11 +195,11 @@ export default function SmartLightingPage() {
               },
             ].map((f, i) => (
               <Reveal key={i} delay={i * 0.06}>
-                <div className="group h-full p-7 rounded-2xl glass border-glow transition-all duration-500 hover:-translate-y-1.5 hover:bg-white/5">
-                  <div className="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-300 border border-cyan-400/30 flex items-center justify-center mb-5 transition-transform duration-500 group-hover:scale-110">
+                <div className="group h-full p-7 rounded-2xl glass border-glow transition-all duration-500 hover:-translate-y-1.5 hover:bg-slate-50">
+                  <div className="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-700 border border-cyan-500/40 flex items-center justify-center mb-5 transition-transform duration-500 group-hover:scale-110">
                     {f.icon}
                   </div>
-                  <h3 className="text-lg font-bold text-white mb-2.5">
+                  <h3 className="text-lg font-bold text-slate-900 mb-2.5">
                     {f.title}
                   </h3>
                   <p className="text-sm text-text-soft leading-7">{f.desc}</p>
@@ -215,11 +215,11 @@ export default function SmartLightingPage() {
         <div className="max-w-7xl mx-auto">
           <Reveal>
             <div className="text-center mb-14">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/20 mb-5">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/30 mb-5">
                 <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse-glow" />
                 نحوه کارکرد
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-5">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-5">
                 سه گام تا{" "}
                 <span className="text-gradient-cyan">روشنایی هوشمند</span>
               </h2>
@@ -232,7 +232,7 @@ export default function SmartLightingPage() {
 
           <div className="grid md:grid-cols-3 gap-6 relative">
             {/* Connector line */}
-            <div className="hidden md:block absolute top-12 right-[16%] left-[16%] h-px bg-gradient-to-l from-cyan-400/0 via-cyan-400/40 to-cyan-400/0" />
+            <div className="hidden md:block absolute top-12 right-[16%] left-[16%] h-px bg-gradient-to-l from-cyan-400/0 via-cyan-500/50 to-cyan-400/0" />
 
             {[
               {
@@ -257,14 +257,14 @@ export default function SmartLightingPage() {
               <Reveal key={i} delay={i * 0.15}>
                 <div className="relative p-7 rounded-2xl glass border-glow h-full text-center">
                   <div className="relative inline-flex items-center justify-center mb-5">
-                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400/30 to-blue-500/30 border border-cyan-400/40 flex items-center justify-center">
+                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400/30 to-blue-500/30 border border-cyan-500/40 flex items-center justify-center">
                       {s.icon}
                     </div>
                     <span className="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-cyan-500 text-[#060818] text-xs font-extrabold flex items-center justify-center">
                       {s.num}
                     </span>
                   </div>
-                  <h3 className="text-lg font-bold text-white mb-2.5">
+                  <h3 className="text-lg font-bold text-slate-900 mb-2.5">
                     {s.title}
                   </h3>
                   <p className="text-sm text-text-soft leading-7">{s.desc}</p>
@@ -280,11 +280,11 @@ export default function SmartLightingPage() {
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/20 mb-5">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/30 mb-5">
                 <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse-glow" />
                 مشخصات فنی
               </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
                 جزئیات{" "}
                 <span className="text-gradient-cyan">فنی محصول</span>
               </h2>
@@ -311,12 +311,12 @@ export default function SmartLightingPage() {
                 ].map((row, i) => (
                   <tr
                     key={i}
-                    className={i % 2 === 0 ? "bg-white/[0.02]" : "bg-transparent"}
+                    className={i % 2 === 0 ? "bg-slate-50" : "bg-transparent"}
                   >
-                    <td className="py-4 px-5 sm:px-7 text-text-soft font-medium border-b border-[#25305e] w-1/2">
+                    <td className="py-4 px-5 sm:px-7 text-text-soft font-medium border-b border-slate-200 w-1/2">
                       {row[0]}
                     </td>
-                    <td className="py-4 px-5 sm:px-7 text-white font-semibold border-b border-[#25305e]">
+                    <td className="py-4 px-5 sm:px-7 text-slate-900 font-semibold border-b border-slate-200">
                       {row[1]}
                     </td>
                   </tr>
@@ -333,11 +333,11 @@ export default function SmartLightingPage() {
         <div className="max-w-7xl mx-auto">
           <Reveal>
             <div className="text-center mb-14">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/20 mb-5">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/30 mb-5">
                 <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse-glow" />
                 کاربردها
               </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-5">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-5">
                 مناسب{" "}
                 <span className="text-gradient-cyan">هر فضا و نیاز</span>
               </h2>
@@ -356,11 +356,11 @@ export default function SmartLightingPage() {
               { icon: <Factory className="w-6 h-6" />, title: "کارخانجات و انبارها", desc: "روشنایی صنعتی هوشمند با تمرکز بر ایمنی و صرفه‌جویی." },
             ].map((u, i) => (
               <Reveal key={i} delay={i * 0.08}>
-                <div className="group h-full p-7 rounded-2xl glass border-glow text-center transition-all duration-500 hover:-translate-y-1.5 hover:bg-white/5">
-                  <div className="w-14 h-14 mx-auto rounded-2xl bg-cyan-500/15 text-cyan-300 border border-cyan-400/30 flex items-center justify-center mb-4 transition-transform duration-500 group-hover:scale-110">
+                <div className="group h-full p-7 rounded-2xl glass border-glow text-center transition-all duration-500 hover:-translate-y-1.5 hover:bg-slate-50">
+                  <div className="w-14 h-14 mx-auto rounded-2xl bg-cyan-500/15 text-cyan-700 border border-cyan-500/40 flex items-center justify-center mb-4 transition-transform duration-500 group-hover:scale-110">
                     {u.icon}
                   </div>
-                  <h3 className="text-base font-bold text-white mb-2">
+                  <h3 className="text-base font-bold text-slate-900 mb-2">
                     {u.title}
                   </h3>
                   <p className="text-xs text-text-soft leading-6">{u.desc}</p>
@@ -378,20 +378,20 @@ export default function SmartLightingPage() {
             <div className="relative overflow-hidden rounded-[2rem] glass-strong border-glow p-8 sm:p-12">
               <div className="absolute inset-0 grid-bg opacity-30 pointer-events-none" />
               <div className="relative grid sm:grid-cols-2 gap-8">
-                <div className="rounded-2xl bg-gradient-to-br from-[#0a1a35] to-[#0c0a30] p-7 border border-cyan-400/20">
+                <div className="rounded-2xl bg-gradient-to-br from-amber-50 to-white p-7 border border-cyan-500/30">
                   <div className="flex items-center gap-3 mb-4">
-                    <Sun className="w-7 h-7 text-yellow-300" />
-                    <h3 className="text-lg font-bold text-white">حالت روز</h3>
+                    <Sun className="w-7 h-7 text-yellow-500" />
+                    <h3 className="text-lg font-bold text-slate-900">حالت روز</h3>
                   </div>
                   <p className="text-sm text-text-soft leading-7">
                     نور سفید و روشن با شدت بالا برای هوشیاری و تمرکز. ایده‌آل برای
                     ساعات کاری، مطالعه و فعالیت‌های روزانه.
                   </p>
                 </div>
-                <div className="rounded-2xl bg-gradient-to-br from-[#1a0a35] to-[#0c0a30] p-7 border border-purple-400/20">
+                <div className="rounded-2xl bg-gradient-to-br from-violet-50 to-white p-7 border border-purple-500/30">
                   <div className="flex items-center gap-3 mb-4">
-                    <Moon className="w-7 h-7 text-purple-300" />
-                    <h3 className="text-lg font-bold text-white">حالت شب</h3>
+                    <Moon className="w-7 h-7 text-purple-700" />
+                    <h3 className="text-lg font-bold text-slate-900">حالت شب</h3>
                   </div>
                   <p className="text-sm text-text-soft leading-7">
                     نور گرم و کم‌شدت برای آرامش و آماده‌شدن برای خواب. مناسب
@@ -409,11 +409,11 @@ export default function SmartLightingPage() {
         <div className="max-w-4xl mx-auto">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/20 mb-5">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/30 mb-5">
                 <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse-glow" />
                 سوالات متداول
               </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
                 پرسش‌های{" "}
                 <span className="text-gradient-cyan">رایج شما</span>
               </h2>
@@ -446,11 +446,11 @@ export default function SmartLightingPage() {
               <Reveal key={i} delay={i * 0.06}>
                 <details className="group rounded-2xl glass border-glow overflow-hidden">
                   <summary className="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer list-none">
-                    <h3 className="text-base font-bold text-white flex items-center gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-cyan-400 shrink-0" />
+                    <h3 className="text-base font-bold text-slate-900 flex items-center gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-cyan-600 shrink-0" />
                       {item.q}
                     </h3>
-                    <span className="w-8 h-8 rounded-full bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-cyan-300 transition-transform duration-300 group-open:rotate-45 shrink-0">
+                    <span className="w-8 h-8 rounded-full bg-cyan-500/10 border border-cyan-500/40 flex items-center justify-center text-cyan-700 transition-transform duration-300 group-open:rotate-45 shrink-0">
                       +
                     </span>
                   </summary>

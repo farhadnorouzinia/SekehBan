@@ -26,11 +26,11 @@ export default function CTASection({
           />
 
           <div className="relative">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/20 mb-5">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/30 mb-5">
               <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse-glow" />
               هوشمند سازه فراسیم
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-5">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-5">
               {title}
             </h2>
             <p className="text-base sm:text-lg text-text-soft leading-8 max-w-2xl mx-auto mb-9">

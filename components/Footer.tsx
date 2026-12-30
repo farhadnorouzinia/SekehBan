@@ -32,7 +32,7 @@ function LinkedinIcon({ className }: { className?: string }) {
 
 export default function Footer() {
   return (
-    <footer className="relative mt-24 border-t border-[#25305e] bg-[#070a1c]/80 backdrop-blur-xl">
+    <footer className="relative mt-24 border-t border-slate-200 bg-white/70 backdrop-blur-xl">
       <div className="absolute inset-0 grid-bg opacity-30 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-5 sm:px-8 pt-16 pb-8">
@@ -40,7 +40,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-3 mb-5">
-              <div className="w-12 h-12 rounded-2xl bg-white flex items-center justify-center overflow-hidden">
+              <div className="w-12 h-12 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center justify-center overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/logo.png"
@@ -49,8 +49,8 @@ export default function Footer() {
                 />
               </div>
               <div className="flex flex-col leading-tight">
-                <span className="text-base font-extrabold text-white">هوشمند سازه فراسیم</span>
-                <span className="text-[10px] text-cyan-300/80 tracking-widest font-medium">
+                <span className="text-base font-extrabold text-slate-900">هوشمند سازه فراسیم</span>
+                <span className="text-[10px] text-cyan-700 tracking-widest font-medium">
                   HOOSHMAND SAZEH FARASIM
                 </span>
               </div>
@@ -64,7 +64,7 @@ export default function Footer() {
 
           {/* Quick links */}
           <div>
-            <h4 className="text-white font-bold mb-5 text-base">دسترسی سریع</h4>
+            <h4 className="text-slate-900 font-bold mb-5 text-base">دسترسی سریع</h4>
             <ul className="space-y-3 text-sm">
               {[
                 { href: "/", label: "خانه" },
@@ -76,7 +76,7 @@ export default function Footer() {
                 <li key={l.href}>
                   <Link
                     href={l.href}
-                    className="text-text-soft hover:text-cyan-300 transition-colors duration-300"
+                    className="text-text-soft hover:text-cyan-700 transition-colors duration-300"
                   >
                     {l.label}
                   </Link>
@@ -87,11 +87,11 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="text-white font-bold mb-5 text-base">تماس با ما</h4>
+            <h4 className="text-slate-900 font-bold mb-5 text-base">تماس با ما</h4>
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3 text-text-soft">
-                <span className="w-9 h-9 shrink-0 rounded-lg bg-cyan-500/10 border border-cyan-400/20 flex items-center justify-center">
-                  <Phone className="w-4 h-4 text-cyan-300" />
+                <span className="w-9 h-9 shrink-0 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center">
+                  <Phone className="w-4 h-4 text-cyan-700" />
                 </span>
                 <div className="flex flex-col">
                   <span className="text-text-muted text-xs">تلفن تماس</span>
@@ -101,8 +101,8 @@ export default function Footer() {
                 </div>
               </li>
               <li className="flex items-start gap-3 text-text-soft">
-                <span className="w-9 h-9 shrink-0 rounded-lg bg-purple-500/10 border border-purple-400/20 flex items-center justify-center">
-                  <Mail className="w-4 h-4 text-purple-300" />
+                <span className="w-9 h-9 shrink-0 rounded-lg bg-purple-500/10 border border-purple-500/30 flex items-center justify-center">
+                  <Mail className="w-4 h-4 text-purple-700" />
                 </span>
                 <div className="flex flex-col">
                   <span className="text-text-muted text-xs">ایمیل</span>
@@ -113,7 +113,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3 text-text-soft">
                 <span className="w-9 h-9 shrink-0 rounded-lg bg-pink-500/10 border border-pink-400/20 flex items-center justify-center">
-                  <MapPin className="w-4 h-4 text-pink-300" />
+                  <MapPin className="w-4 h-4 text-pink-700" />
                 </span>
                 <div className="flex flex-col">
                   <span className="text-text-muted text-xs">آدرس</span>
@@ -127,7 +127,7 @@ export default function Footer() {
 
           {/* Social */}
           <div>
-            <h4 className="text-white font-bold mb-5 text-base">هوشمند سازه فراسیم</h4>
+            <h4 className="text-slate-900 font-bold mb-5 text-base">هوشمند سازه فراسیم</h4>
             <p className="text-sm text-text-soft mb-5 leading-7">
               برای دریافت آخرین اخبار محصولات و اطلاعات بیشتر، با ما در تماس
               باشید یا از شبکه‌های اجتماعی ما دیدن کنید.
@@ -135,21 +135,21 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <a
                 href="#"
-                className="w-10 h-10 rounded-xl glass flex items-center justify-center text-text-soft hover:text-cyan-300 hover:border-cyan-400/40 transition"
+                className="w-10 h-10 rounded-xl glass flex items-center justify-center text-text-soft hover:text-cyan-700 hover:border-cyan-500/50 transition"
                 aria-label="اینستاگرام"
               >
                 <InstagramIcon className="w-4 h-4" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-xl glass flex items-center justify-center text-text-soft hover:text-cyan-300 hover:border-cyan-400/40 transition"
+                className="w-10 h-10 rounded-xl glass flex items-center justify-center text-text-soft hover:text-cyan-700 hover:border-cyan-500/50 transition"
                 aria-label="لینکدین"
               >
                 <LinkedinIcon className="w-4 h-4" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-xl glass flex items-center justify-center text-text-soft hover:text-cyan-300 hover:border-cyan-400/40 transition"
+                className="w-10 h-10 rounded-xl glass flex items-center justify-center text-text-soft hover:text-cyan-700 hover:border-cyan-500/50 transition"
                 aria-label="تلگرام"
               >
                 <TelegramIcon className="w-4 h-4" />
@@ -158,13 +158,13 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-[#25305e] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-text-muted">
+        <div className="mt-12 pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-text-muted">
           <p>
             © ۱۴۰۴ تمامی حقوق برای شرکت هوشمند سازه فراسیم محفوظ است.
           </p>
           <p className="flex items-center gap-2">
             طراحی و توسعه با
-            <span className="text-pink-400">♥</span>
+            <span className="text-pink-600">♥</span>
             توسط تیم هوشمند سازه فراسیم
           </p>
         </div>

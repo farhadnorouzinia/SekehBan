@@ -31,25 +31,25 @@ export default function Header() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "py-3 backdrop-blur-xl bg-[#060818]/85 border-b border-[#25305e]"
+          ? "py-3 backdrop-blur-xl bg-white/85 border-b border-slate-200"
           : "py-5 bg-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-4">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative w-12 h-12 rounded-2xl bg-white flex items-center justify-center overflow-hidden shadow-[0_0_24px_-4px_rgba(0,229,255,0.6)] group-hover:shadow-[0_0_36px_-2px_rgba(168,85,247,0.7)] transition-all duration-500">
+          <div className="relative w-12 h-12 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center justify-center overflow-hidden shadow-[0_10px_30px_-10px_rgba(8,145,178,0.45)] group-hover:shadow-[0_12px_32px_-8px_rgba(124,58,237,0.45)] transition-all duration-500">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/logo.png"
               alt="لوگوی هوشمند سازه فراسیم"
               className="w-full h-full object-contain p-1.5"
             />
-            <span className="absolute inset-0 rounded-2xl border border-white/30 pointer-events-none" />
+            <span className="absolute inset-0 rounded-2xl border border-slate-200 pointer-events-none" />
           </div>
           <div className="flex flex-col leading-tight">
-            <span className="text-base font-extrabold text-white">هوشمند سازه فراسیم</span>
-            <span className="text-[10px] text-cyan-300/80 tracking-widest font-medium">
+            <span className="text-base font-extrabold text-slate-900">هوشمند سازه فراسیم</span>
+            <span className="text-[10px] text-cyan-700 tracking-widest font-medium">
               HOOSHMAND SAZEH FARASIM
             </span>
           </div>
@@ -70,12 +70,12 @@ export default function Header() {
                 href={link.href}
                 className={`relative px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 ${
                   active
-                    ? "text-white"
-                    : "text-text-soft hover:text-white"
+                    ? "text-slate-900"
+                    : "text-text-soft hover:text-slate-900"
                 }`}
               >
                 {active && (
-                  <span className="absolute inset-0 rounded-xl bg-gradient-to-r from-cyan-500/20 to-purple-500/20 border border-cyan-400/30" />
+                  <span className="absolute inset-0 rounded-xl bg-gradient-to-r from-cyan-500/20 to-purple-500/20 border border-cyan-500/40" />
                 )}
                 <span className="relative">{link.label}</span>
               </Link>
@@ -86,7 +86,7 @@ export default function Header() {
         {/* Mobile toggle */}
         <button
           onClick={() => setOpen((v) => !v)}
-          className="lg:hidden w-11 h-11 rounded-xl glass flex items-center justify-center text-white"
+          className="lg:hidden w-11 h-11 rounded-xl glass flex items-center justify-center text-slate-900"
           aria-label="منو"
         >
           {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -113,8 +113,8 @@ export default function Header() {
                 href={link.href}
                 className={`px-4 py-3 rounded-xl text-sm font-medium transition-all ${
                   active
-                    ? "bg-gradient-to-r from-cyan-500/20 to-purple-500/20 border border-cyan-400/30 text-white"
-                    : "text-text-soft hover:bg-white/5 hover:text-white"
+                    ? "bg-gradient-to-r from-cyan-500/20 to-purple-500/20 border border-cyan-500/40 text-slate-900"
+                    : "text-text-soft hover:bg-slate-50 hover:text-slate-900"
                 }`}
               >
                 {link.label}

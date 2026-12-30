@@ -34,13 +34,13 @@ export default function HomePage() {
 
         <div className="relative max-w-4xl mx-auto text-center">
           <Reveal>
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/30 mb-6">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/40 mb-6">
               <Sparkles className="w-3.5 h-3.5" />
               فناوری هوشمند برای زندگی مدرن
             </span>
           </Reveal>
           <Reveal delay={0.1}>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.15] mb-6">
               دنیای خود را
               <br />
               <span className="text-gradient">هوشمندتر و امن‌تر</span>
@@ -51,11 +51,11 @@ export default function HomePage() {
           <Reveal delay={0.2}>
             <p className="text-base sm:text-lg text-text-soft leading-8 max-w-2xl mx-auto mb-8">
               هوشمند سازه فراسیم، ارائه‌دهنده دو فناوری پیشرفته:{" "}
-              <span className="text-cyan-300 font-semibold">
+              <span className="text-cyan-700 font-semibold">
                 سیستم روشنایی هوشمند
               </span>{" "}
               برای کنترل کامل نور و صرفه‌جویی در مصرف برق، و{" "}
-              <span className="text-purple-300 font-semibold">
+              <span className="text-purple-700 font-semibold">
                 دستگاه تشخیص سکه اصل سکه بان
               </span>{" "}
               با دقت بالا و روش غیرتماسی برای صرافی‌ها، طلافروشی‌ها و
@@ -77,7 +77,7 @@ export default function HomePage() {
       </section>
 
       {/* Trust bar / Marquee */}
-      <section className="relative py-6 border-y border-[#25305e] bg-[#070a1c]/60 overflow-hidden">
+      <section className="relative py-6 border-y border-slate-200 bg-white/50 overflow-hidden">
         <div className="flex items-center gap-12 animate-marquee whitespace-nowrap">
           {[...Array(2)].map((_, k) => (
             <div key={k} className="flex items-center gap-12 px-6">
@@ -92,7 +92,7 @@ export default function HomePage() {
                 "روش غیرتماسی، بدون آسیب به سکه",
               ].map((t, i) => (
                 <div key={i} className="flex items-center gap-3">
-                  <CheckCircle2 className="w-4 h-4 text-cyan-400" />
+                  <CheckCircle2 className="w-4 h-4 text-cyan-600" />
                   <span className="text-sm text-text-soft font-medium">
                     {t}
                   </span>
@@ -121,7 +121,7 @@ export default function HomePage() {
                 href="/smart-lighting"
                 badge="سیستم روشنایی هوشمند"
                 badgeColor="cyan"
-                icon={<Lightbulb className="w-10 h-10 text-cyan-300" />}
+                icon={<Lightbulb className="w-10 h-10 text-cyan-700" />}
                 title="HSF لایت"
                 subtitle="HSF Smart Lighting"
                 description="سیستم یکپارچه روشنایی هوشمند با کنترل از راه دور، سنسور حرکت، تنظیم شدت و رنگ نور و سناریوهای شخصی‌سازی‌شده. مصرف برق را هوشمندانه کاهش دهید."
@@ -141,7 +141,7 @@ export default function HomePage() {
                 href="/coin-detector"
                 badge="دستگاه تشخیص سکه اصل"
                 badgeColor="purple"
-                icon={<Coins className="w-10 h-10 text-purple-300" />}
+                icon={<Coins className="w-10 h-10 text-purple-700" />}
                 title="سکه بان"
                 description="دستگاه پیشرفته تشخیص سکه‌های اصل با روش غیرتماسی، بدون کوچک‌ترین صدمه به سکه‌ها؛ حتی سکه‌های داخل کاور. مناسب صرافی‌ها، طلافروشی‌ها، کلکسیونرها و همه کسانی که به نحوی با سکه‌های طلا سروکار دارند."
                 features={[
@@ -210,17 +210,17 @@ export default function HomePage() {
               },
             ].map((f, i) => (
               <Reveal key={i} delay={i * 0.08}>
-                <div className="group h-full p-7 rounded-2xl glass border-glow transition-all duration-500 hover:-translate-y-1.5 hover:bg-white/5">
+                <div className="group h-full p-7 rounded-2xl glass border-glow transition-all duration-500 hover:-translate-y-1.5 hover:bg-slate-50">
                   <div
                     className={`w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-transform duration-500 group-hover:scale-110 ${
                       f.color === "cyan"
-                        ? "bg-cyan-500/15 text-cyan-300 border border-cyan-400/30"
-                        : "bg-purple-500/15 text-purple-300 border border-purple-400/30"
+                        ? "bg-cyan-500/15 text-cyan-700 border border-cyan-500/40"
+                        : "bg-purple-500/15 text-purple-700 border border-purple-500/40"
                     }`}
                   >
                     {f.icon}
                   </div>
-                  <h3 className="text-lg font-bold text-white mb-2.5">
+                  <h3 className="text-lg font-bold text-slate-900 mb-2.5">
                     {f.title}
                   </h3>
                   <p className="text-sm text-text-soft leading-7">{f.desc}</p>
@@ -250,17 +250,17 @@ export default function HomePage() {
               { icon: <Award className="w-5 h-5" />, label: "موزه‌ها و کلکسیونرها", color: "cyan" },
             ].map((u, i) => (
               <Reveal key={i} delay={i * 0.08}>
-                <div className="p-6 rounded-2xl glass border-glow text-center transition-all duration-500 hover:-translate-y-1.5 hover:bg-white/5">
+                <div className="p-6 rounded-2xl glass border-glow text-center transition-all duration-500 hover:-translate-y-1.5 hover:bg-slate-50">
                   <div
                     className={`w-12 h-12 mx-auto rounded-xl flex items-center justify-center mb-4 ${
                       u.color === "cyan"
-                        ? "bg-cyan-500/15 text-cyan-300 border border-cyan-400/30"
-                        : "bg-purple-500/15 text-purple-300 border border-purple-400/30"
+                        ? "bg-cyan-500/15 text-cyan-700 border border-cyan-500/40"
+                        : "bg-purple-500/15 text-purple-700 border border-purple-500/40"
                     }`}
                   >
                     {u.icon}
                   </div>
-                  <p className="text-sm font-semibold text-white">{u.label}</p>
+                  <p className="text-sm font-semibold text-slate-900">{u.label}</p>
                 </div>
               </Reveal>
             ))}

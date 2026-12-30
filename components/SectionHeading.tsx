@@ -23,12 +23,12 @@ export default function SectionHeading({
       }`}
     >
       {eyebrow && (
-        <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-300 bg-cyan-500/10 border border-cyan-400/20">
+        <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-cyan-700 bg-cyan-500/10 border border-cyan-500/30">
           <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse-glow" />
           {eyebrow}
         </span>
       )}
-      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight">
         {title}
       </h2>
       {description && (
@@ -43,7 +43,7 @@ export default function SectionHeading({
       {link && (
         <Link
           href={link.href}
-          className="group inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-200 transition"
+          className="group inline-flex items-center gap-2 text-sm font-semibold text-cyan-700 hover:text-cyan-600 transition"
         >
           {link.label}
           <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
