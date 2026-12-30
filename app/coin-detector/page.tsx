@@ -140,21 +140,21 @@ export default function CoinDetectorPage() {
             {[
               {
                 src: "/images/coin-1.jpg",
-                alt: "تشخیص اصالت سکه طلا همراه با کاور و شناسنامه",
-                title: "تشخیص سریع اصالت",
-                desc: "ارزیابی سکه‌های طلا به همراه شناسنامه و کاور، بدون خارج‌کردن سکه از بسته‌بندی.",
+                alt: "تشخیص سکه گرمی همراه با شناسنامه و کاور توسط سکه بان",
+                title: "تشخیص سکه گرمی",
+                desc: "ارزیابی سکه گرمی به همراه شناسنامه و کاور، بدون خارج‌کردن سکه از بسته‌بندی.",
               },
               {
                 src: "/images/coin-2.jpg",
-                alt: "بررسی سکه در کاور و بسته‌بندی اصلی",
-                title: "بررسی در بسته‌بندی اصلی",
-                desc: "ارزیابی سکه بدون بازکردن کاور و بدون کوچک‌ترین صدمه به سکه یا بسته‌بندی آن.",
+                alt: "بررسی ربع‌سکه در کاور و بسته‌بندی اصلی توسط سکه بان",
+                title: "تشخیص ربع‌سکه",
+                desc: "ارزیابی ربع‌سکه بدون بازکردن کاور و بدون کوچک‌ترین صدمه به سکه یا بسته‌بندی آن.",
               },
               {
                 src: "/images/coin-3.jpg",
-                alt: "ارزیابی سکه‌های دارای ضمانت بانکی",
-                title: "سکه‌های دارای ضمانت",
-                desc: "تطبیق مشخصات سکه‌های بانکی با اطلاعات درج‌شده روی بسته‌بندی و شناسنامه.",
+                alt: "ارزیابی نیم‌سکه دارای شناسنامه بانکی توسط سکه بان",
+                title: "تشخیص نیم‌سکه",
+                desc: "تطبیق مشخصات نیم‌سکه با اطلاعات درج‌شده روی بسته‌بندی و شناسنامه.",
               },
               {
                 src: "/images/coin-4.jpg",
@@ -171,12 +171,12 @@ export default function CoinDetectorPage() {
             ].map((g, i) => (
               <Reveal key={i} delay={i * 0.1}>
                 <figure className="group overflow-hidden rounded-3xl glass border-glow transition-all duration-500 hover:-translate-y-1.5">
-                  <div className=" relative aspect-[4/3] p-3">
+                  <div className="relative aspect-[4/3] p-3">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={g.src}
                       alt={g.alt}
-                      className="h-full w-full object-cover rounded-2xl transition-transform duration-700 group-hover:scale-105"
+                      className="h-full w-full object-contain rounded-2xl transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>
                   <figcaption className="p-5">
