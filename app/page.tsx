@@ -152,7 +152,7 @@ export default function HomePage() {
                 ]}
                 imagePlaceholder="PRODUCT IMAGE"
                 imageHint="عکس محصول به‌زودی اضافه می‌شود"
-                imageBaseSrc="/images/coin-detector"
+                imageBaseSrc="/images/coin-home"
               />
             </Reveal>
           </div>

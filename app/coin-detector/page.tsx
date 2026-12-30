@@ -5,7 +5,6 @@ import {
   Database,
   Gauge,
   ShieldCheck,
-  Sparkles,
   CheckCircle2,
   ArrowLeft,
   Zap,
@@ -43,12 +42,6 @@ export default function CoinDetectorPage() {
         <div className="relative max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
             <div className="text-center lg:text-right">
-              <Reveal>
-                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-purple-700 bg-purple-500/10 border border-purple-500/40 mb-6">
-                  <Coins className="w-3.5 h-3.5" />
-                  محصول دوم - دستگاه تشخیص سکه اصل
-                </span>
-              </Reveal>
               <Reveal delay={0.1}>
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.15] mb-6">
                   <span className="text-gradient-purple">سکه بان</span>
@@ -78,7 +71,7 @@ export default function CoinDetectorPage() {
             </div>
 
             <Reveal delay={0.3} y={40}>
-              <div className="relative">
+              <div className="relative w-1/2 min-w-[230px] mx-auto">
                 <ImagePlaceholder
                   label="سکه بان"
                   hint="عکس محصول به‌زودی اضافه می‌شود"
@@ -137,8 +130,8 @@ export default function CoinDetectorPage() {
                 بررسی سکه‌های طلا <span className="text-gradient-purple">در عمل</span>
               </h2>
               <p className="text-sm sm:text-base text-text-soft leading-7 max-w-2xl mx-auto">
-                نمونه‌هایی واقعی از کنترل و ارزیابی سکه‌های طلا؛ همراه با کاور،
-                شناسنامه و بسته‌بندی اصلی — بدون آسیب به سکه.
+                نمونه‌هایی واقعی از بررسی سکه‌های اصل و شناسایی سکه‌های تقلبی؛
+                همراه با کاور، شناسنامه و بسته‌بندی اصلی — بدون آسیب به سکه.
               </p>
             </div>
           </Reveal>
@@ -163,15 +156,27 @@ export default function CoinDetectorPage() {
                 title: "سکه‌های دارای ضمانت",
                 desc: "تطبیق مشخصات سکه‌های بانکی با اطلاعات درج‌شده روی بسته‌بندی و شناسنامه.",
               },
+              {
+                src: "/images/coin-4.jpg",
+                alt: "نمایش خطای ERR هنگام قرار دادن سکه تقلبی روی دستگاه سکه بان",
+                title: "شناسایی سکه تقلبی",
+                desc: "سکه‌های تقلبی، حتی در کاور و بسته‌بندی، روی نمایشگر با عبارت ERR مشخص می‌شوند.",
+              },
+              {
+                src: "/images/coin-5.jpg",
+                alt: "شناسایی ربع‌سکه تقلبی توسط دستگاه سکه بان",
+                title: "شناسایی ربع‌سکه تقلبی",
+                desc: "ربع‌سکه‌های تقلبی نیز در کمتر از ۵ ثانیه شناسایی و با نمایش ERR اعلام می‌شوند.",
+              },
             ].map((g, i) => (
               <Reveal key={i} delay={i * 0.1}>
                 <figure className="group overflow-hidden rounded-3xl glass border-glow transition-all duration-500 hover:-translate-y-1.5">
-                  <div className="relative aspect-[4/3] overflow-hidden">
+                  <div className="checker-bg relative aspect-[4/3] p-3">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={g.src}
                       alt={g.alt}
-                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      className="h-full w-full object-cover rounded-2xl transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>
                   <figcaption className="p-5">
@@ -259,11 +264,6 @@ export default function CoinDetectorPage() {
                 title: "نمایش دیجیتال فوری",
                 desc: "نتیجه تشخیص در کمتر از ۵ ثانیه روی نمایشگر دیجیتال نمایش داده می‌شود.",
               },
-              {
-                icon: <ShieldCheck className="w-6 h-6" />,
-                title: "گزارش قابل ذخیره",
-                desc: "هر تشخیص را می‌توانید با تاریخ، ساعت و نتیجه ذخیره و در صورت نیاز چاپ کنید.",
-              },
             ].map((f, i) => (
               <Reveal key={i} delay={i * 0.06}>
                 <div className="group h-full p-7 rounded-2xl glass border-glow transition-all duration-500 hover:-translate-y-1.5 hover:bg-slate-50">
@@ -308,20 +308,20 @@ export default function CoinDetectorPage() {
             {[
               {
                 num: "۰۱",
-                title: "قرار دادن سکه",
-                desc: "سکه را روی سکوی مخصوص دستگاه قرار دهید. حتی نیازی به خارج‌کردن آن از کاور نیست.",
-                icon: <Coins className="w-6 h-6" />,
+                title: "اتصال برق به دستگاه",
+                desc: "اتصال دستگاه از طریق کابل مخصوص همراه دستگاه به منبع تغذیه با مشخصات USB 5V، 500mA و صبر تا علامت OK نمایش داده شود و ۲ بار بوق بزند.",
+                icon: <Zap className="w-6 h-6" />,
               },
               {
                 num: "۰۲",
-                title: "آنالیز خودکار",
-                desc: "دستگاه در کمتر از ۵ ثانیه، سکه را با تمام سنسورها بررسی و با پایگاه داده مقایسه می‌کند.",
-                icon: <Cpu className="w-6 h-6" />,
+                title: "قرار دادن سکه",
+                desc: "قرار دادن سکه روی مرکز مشخص‌شده روی دستگاه. برای سکه‌های بدون کاور باید از پد مخصوص همراه دستگاه زیر سکه استفاده شود.",
+                icon: <Coins className="w-6 h-6" />,
               },
               {
                 num: "۰۳",
-                title: "نتیجه فوری",
-                desc: "نتیجه تشخیص اصالت سکه روی نمایشگر دیجیتال نمایش داده می‌شود.",
+                title: "آنالیز فوری",
+                desc: "در کمتر از ۵ ثانیه، چنانچه سکه اصل باشد نوع آن مشخص و یک بوق کوتاه زده می‌شود. اگر سکه دقیقاً در مرکز نباشد یا در اثر حباب کاور سکه بالاتر از سطح قرار گیرد، ممکن است دستگاه خطا نشان دهد؛ در این شرایط با هم‌مرکز‌کردن سکه یا فشار آرام دست می‌توانید نتیجه را مشاهده نمایید.",
                 icon: <ShieldCheck className="w-6 h-6" />,
               },
             ].map((s, i) => (
@@ -343,6 +343,16 @@ export default function CoinDetectorPage() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal delay={0.2}>
+            <div className="mt-10 max-w-3xl mx-auto rounded-2xl border border-amber-400/50 bg-amber-50 px-6 sm:px-8 py-5 text-center">
+              <p className="text-sm text-amber-900 leading-7">
+                <strong className="font-extrabold">تذکر: </strong>
+                ممکن است گاهی نیاز به ۲ بار انجام تست باشد؛ چنانچه یک‌بار ERR
+                را نشان داد، برای ۵ ثانیه دیگر هم صبر نمایید.
+              </p>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -371,12 +381,10 @@ export default function CoinDetectorPage() {
                   ["سازگاری با کاور سکه", "بله، بدون نیاز به خارج‌کردن سکه از کاور"],
                   ["سرعت تشخیص هر سکه", "کمتر از ۵ ثانیه"],
                   ["قابلیت تعریف", "امکان تعریف انواع سکه یا احجام فلزی مشابه در صورت نیاز"],
-                  ["نمایشگر", "LCD رنگی ۳٫۵ اینچ"],
-                  ["اتصال", "USB، Wi-Fi (اختیاری)"],
-                  ["حافظه داخلی", "۱۶ گیگابایت (قابل ارتقا)"],
-                  ["منبع تغذیه", "آداپتور ۱۲ ولت / باتری داخلی"],
-                  ["ابعاد دستگاه", "۲۲ × ۱۸ × ۱۲ سانتی‌متر"],
-                  ["وزن دستگاه", "۲٫۵ کیلوگرم"],
+                  ["نمایشگر", "7-seg 3 رقمی"],
+                  ["منبع تغذیه", "USB 5V، 500mA"],
+                  ["ابعاد دستگاه", "۱۳۲ × ۹۸ × ۳۰ میلی‌متر"],
+                  ["وزن دستگاه", "۱۷۰ گرم"],
                   ["گارانتی", "۱۲ ماه"],
                 ].map((row, i) => (
                   <tr
@@ -513,7 +521,7 @@ export default function CoinDetectorPage() {
             {[
               {
                 q: "آیا این دستگاه همه نوع سکه را تشخیص می‌دهد؟",
-                a: "بله. امکان تعریف انواع سکه یا احجام فلزی مشابه در صورت نیاز وجود دارد و سکه خاص مورد‌نظرتان نیز توسط کارشناسان ما به دستگاه اضافه می‌شود.",
+                a: "در حال حاضر این دستگاه سکه‌های پرکاربرد مانند انواع سکه تمام، نیم، ربع و گرمی را تشخیص می‌دهد. ولی در صورت نیاز امکان طراحی دستگاه برای هر نوع سکه دیگر هم توسط شرکت وجود دارد.",
               },
               {
                 q: "آیا تشخیص سکه داخل کاور هم امکان‌پذیر است؟",
@@ -526,10 +534,6 @@ export default function CoinDetectorPage() {
               {
                 q: "آیا برای استفاده از دستگاه آموزش نیاز است؟",
                 a: "خیر. دستگاه به‌گونه‌ای طراحی شده که هر کسی بدون نیاز به آموزش تخصصی بتواند از آن استفاده کند. کافی است سکه را روی سکوی دستگاه قرار دهید و نتیجه را روی نمایشگر ببینید.",
-              },
-              {
-                q: "پایگاه داده دستگاه چطور به‌روزرسانی می‌شود؟",
-                a: "پایگاه داده دستگاه از طریق اتصال USB یا Wi-Fi (در مدل‌های مجهز) به‌طور دوره‌ای به‌روزرسانی می‌شود. این به‌روزرسانی‌ها شامل سکه‌های جدید است و در طول گارانتی رایگان است.",
               },
               {
                 q: "آیا دستگاه برای سکه‌های قدیمی و کمیاب هم کاربرد دارد؟",
